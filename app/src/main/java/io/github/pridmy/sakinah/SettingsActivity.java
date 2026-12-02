@@ -1,4 +1,4 @@
-package io.github.sakinah.screensaver;
+package io.github.pridmy.sakinah;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -29,7 +29,7 @@ import java.util.Locale;
 public class SettingsActivity extends Activity {
     private static final int GOLD = 0xFFE8C77A;
     private static final int REQ_LOCATION = 7;
-    private static final String ADB_CMD = "adb shell settings put secure screensaver_components io.github.sakinah.screensaver/.SakinahDream";
+    private static final String ADB_CMD = "adb shell settings put secure screensaver_components io.github.pridmy.sakinah/.SakinahDream";
 
     private boolean ar;
     private LinearLayout list;

@@ -1,4 +1,4 @@
-package io.github.sakinah.screensaver;
+package io.github.pridmy.sakinah;
 
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;

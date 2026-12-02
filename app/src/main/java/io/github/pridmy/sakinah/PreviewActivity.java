@@ -1,4 +1,4 @@
-package io.github.sakinah.screensaver;
+package io.github.pridmy.sakinah;
 
 import android.app.Activity;
 import android.os.Bundle;

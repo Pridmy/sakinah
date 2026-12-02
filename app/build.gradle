@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace 'io.github.sakinah.screensaver'
+    namespace 'io.github.pridmy.sakinah'
     compileSdk 34
 
     defaultConfig {
-        // Placeholder namespace: change "sakinah" to your GitHub username/org before publishing to a store.
-        applicationId 'io.github.sakinah.screensaver'
+        // Package: io.github.pridmy.sakinah (https://github.com/pridmy/sakinah)
+        applicationId 'io.github.pridmy.sakinah'
         minSdk 26
         targetSdk 34
         versionCode 1

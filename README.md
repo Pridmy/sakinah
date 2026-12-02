@@ -1,5 +1,11 @@
 # سكينة · Sakinah
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/pridmy/sakinah/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-pridmy%2Fsakinah-181717?logo=github)](https://github.com/pridmy/sakinah)
+[![Releases](https://img.shields.io/github/v/release/pridmy/sakinah?include_prereleases)](https://github.com/pridmy/sakinah/releases)
+
+**المصدر:** [github.com/pridmy/sakinah](https://github.com/pridmy/sakinah) · **Source:** [github.com/pridmy/sakinah](https://github.com/pridmy/sakinah)
+
 **شاشة توقف هادئة لتلفزيون أندرويد (Android TV / Google TV)** — ساعة، تاريخ هجري وميلادي، أذكار متجددة، مواقيت الصلاة مع العد التنازلي للصلاة القادمة، والطقس. خلفية داكنة وتوزيع بسيط يترك معظم الشاشة فارغة.
 
 **A calm Android TV / Google TV screensaver (DreamService)** — clock, Hijri and Gregorian dates, rotating adhkar, the five prayer times with a countdown to the next one, and the weather. Dark background, minimal layout, most of the screen left empty.
@@ -30,13 +36,13 @@
    adb connect <TV-IP>:5555
    adb install -r sakinah-release.apk      # أو app-debug.apk
    ```
-2. أو نزّل APK من صفحة **Releases** (عند نشرها) وثبّته بأي مدير ملفات.
+2. أو نزّل APK من [صفحة الإصدارات](https://github.com/pridmy/sakinah/releases) وثبّته بأي مدير ملفات.
 
 ### تعيين سكينة كشاشة توقف
 - من إعدادات التلفزيون: **الإعدادات ← الجهاز ← شاشة التوقف** (تختلف التسمية حسب الجهاز)، أو من زر «تعيين سكينة كشاشة توقف» داخل التطبيق.
 - إن كان جهازك يخفي هذا الإعداد:
   ```bash
-  adb shell settings put secure screensaver_components io.github.sakinah.screensaver/.SakinahDream
+  adb shell settings put secure screensaver_components io.github.pridmy.sakinah/.SakinahDream
   adb shell settings put secure screensaver_enabled 1
   adb shell settings put secure screensaver_activate_on_sleep 1
   ```
@@ -52,8 +58,8 @@
 ### الخطوط
 الخطوط المرفقة مرخّصة SIL OFL (انظر مجلد `licenses/`). لاستخدام خطك الخاص دون إعادة توزيعه:
 ```bash
-adb shell mkdir -p /sdcard/Android/data/io.github.sakinah.screensaver/files/fonts
-adb push MyFont.ttf /sdcard/Android/data/io.github.sakinah.screensaver/files/fonts/custom.ttf
+adb shell mkdir -p /sdcard/Android/data/io.github.pridmy.sakinah/files/fonts
+adb push MyFont.ttf /sdcard/Android/data/io.github.pridmy.sakinah/files/fonts/custom.ttf
 ```
 ثم اختر «خطي الخاص» من الإعدادات (يدعم `custom.ttf` أو `custom.otf`). إن لم يظهر المجلد شغّل التطبيق مرة واحدة أولًا.
 
@@ -67,7 +73,7 @@ adb push MyFont.ttf /sdcard/Android/data/io.github.sakinah.screensaver/files/fon
 ./gradlew assembleDebug      # app/build/outputs/apk/debug/app-debug.apk
 ./gradlew assembleRelease    # موقّع بمفتاح debug للتثبيت عبر ADB؛ استخدم مفتاحك للنشر
 ```
-المتطلبات: JDK 17 وAndroid SDK 34. معرّف الحزمة المؤقت `io.github.sakinah.screensaver` — غيّر `sakinah` إلى اسم حسابك على GitHub قبل النشر.
+المتطلبات: JDK 17 وAndroid SDK 34. معرّف الحزمة: `io.github.pridmy.sakinah`. المستودع: [github.com/pridmy/sakinah](https://github.com/pridmy/sakinah).
 
 ---
 
@@ -91,13 +97,13 @@ adb push MyFont.ttf /sdcard/Android/data/io.github.sakinah.screensaver/files/fon
 adb connect <TV-IP>:5555
 adb install -r sakinah-release.apk      # or app-debug.apk
 ```
-Or download the APK from **Releases** (once published) and sideload it with any file manager.
+Or download the APK from [Releases](https://github.com/pridmy/sakinah/releases) and sideload it with any file manager.
 
 ### Set it as the screensaver
 - TV **Settings → Device Preferences → Screen saver** (wording varies), or the "Set Sakinah as the screensaver" button in the app.
 - If your device hides the setting:
   ```bash
-  adb shell settings put secure screensaver_components io.github.sakinah.screensaver/.SakinahDream
+  adb shell settings put secure screensaver_components io.github.pridmy.sakinah/.SakinahDream
   adb shell settings put secure screensaver_enabled 1
   adb shell settings put secure screensaver_activate_on_sleep 1
   ```
@@ -110,8 +116,8 @@ Or download the APK from **Releases** (once published) and sideload it with any 
 ### Fonts
 Bundled fonts are under the SIL OFL (see `licenses/`). To use your own font privately, without redistributing it:
 ```bash
-adb shell mkdir -p /sdcard/Android/data/io.github.sakinah.screensaver/files/fonts
-adb push MyFont.ttf /sdcard/Android/data/io.github.sakinah.screensaver/files/fonts/custom.ttf
+adb shell mkdir -p /sdcard/Android/data/io.github.pridmy.sakinah/files/fonts
+adb push MyFont.ttf /sdcard/Android/data/io.github.pridmy.sakinah/files/fonts/custom.ttf
 ```
 Then choose "My own font" in Settings (`custom.ttf` or `custom.otf`). Launch the app once first so the folder exists.
 
@@ -127,7 +133,7 @@ Please respect each service's terms. If you fork and distribute this widely, con
 ./gradlew assembleDebug      # app/build/outputs/apk/debug/app-debug.apk
 ./gradlew assembleRelease    # signed with the debug key for ADB sideloading; use your own key to publish
 ```
-Requires JDK 17 and Android SDK 34. The package name `io.github.sakinah.screensaver` is a placeholder: replace `sakinah` with your GitHub username before publishing.
+Requires JDK 17 and Android SDK 34. Package name: `io.github.pridmy.sakinah`. Repository: [github.com/pridmy/sakinah](https://github.com/pridmy/sakinah).
 
 ### Project layout
 `SakinahScene` (the drawing, shared by the dream and the preview) · `SakinahDream` (DreamService) · `SettingsActivity` · `Locator` (auto location, city search) · `Data` (Aladhan + Open-Meteo + cache) · `Fonts` · `I18n` · `Config`.
