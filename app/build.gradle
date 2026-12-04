@@ -27,5 +27,7 @@ android {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
+    // Needed so Net can read the official versionName (AGP 8 does not generate BuildConfig by default).
+    buildFeatures { buildConfig true }
     lint { abortOnError false }
 }

@@ -14,7 +14,7 @@ final class Net {
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         c.setConnectTimeout(10000);
         c.setReadTimeout(15000);
-        c.setRequestProperty("User-Agent", "Sakinah-TV-Screensaver/1.2 (open source)");
+        c.setRequestProperty("User-Agent", "Sakinah-TV-Screensaver/" + BuildConfig.VERSION_NAME + " (open source)");
         try {
             if (c.getResponseCode() != 200) throw new IllegalStateException("HTTP " + c.getResponseCode());
             try (InputStream in = c.getInputStream()) {
