@@ -77,4 +77,21 @@ final class Lang {
 
     /** One string in the app's language from any Context. */
     static String str(Context c, int id) { return wrap(c).getString(id); }
+
+    private static java.util.Map<String, String> makkahNames;
+
+    /** The built-in name of Makkah in each of the app's languages, by code. Read once from the resources. */
+    static synchronized java.util.Map<String, String> makkahNames(Context c) {
+        if (makkahNames == null) {
+            java.util.Map<String, String> m = new java.util.HashMap<>();
+            Configuration base = c.getResources().getConfiguration();
+            for (String code : CODES) {
+                Configuration cfg = new Configuration(base);
+                cfg.setLocale(locale(code));
+                m.put(code, c.createConfigurationContext(cfg).getString(R.string.makkah));
+            }
+            makkahNames = m;
+        }
+        return makkahNames;
+    }
 }

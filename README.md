@@ -20,12 +20,14 @@ no ads, no account and no API key.
 
 ## Screenshots
 
-![Sakinah in English with IBM Plex Sans Arabic](docs/screenshot.jpg)
+| Arabic | English |
+|---|---|
+| ![Sakinah running as the screensaver, in Arabic](docs/screenshots/screensaver-ar.png) | ![Sakinah running as the screensaver, in English](docs/screenshots/screensaver-en.png) |
+| **Turkish** | **Bengali** |
+| ![Sakinah running as the screensaver, in Turkish](docs/screenshots/screensaver-tr.png) | ![Sakinah running as the screensaver, in Bengali](docs/screenshots/screensaver-bn.png) |
 
-![Sakinah in Arabic, Turkish, Russian and Bengali](docs/languages.png)
-
-*Renders of the app's own drawing code at 1280×720, made off-device with sample prayer times and weather (Dammam).
-They are not screenshots from a TV.*
+*Screen captures (`adb shell screencap`, 1920×1080) of the real screensaver (`DreamService`) of version 1.1.0 on a
+Xiaomi Mi TV Stick, with the built-in Makkah city and live prayer times and weather.*
 
 ## Features
 
@@ -66,12 +68,14 @@ Nothing in the launcher changes: Sakinah never edits it and the launcher never d
 | Where | What happens |
 |---|---|
 | **Home** | Sakinah declares a CleanYourTV [module card](https://github.com/Gathin23/cleanyourtv/blob/main/docs/modules.md). The launcher asks once; answer **Show** and a **Sakinah** tile (gold glow) opens Sakinah's settings, with Preview and the language, city and font choices. Hold OK on Settings, then Module cards, to change the answer later. |
-| **TV settings > Screen saver** | Choose **Sakinah**. Android, not the launcher, starts it when the TV is idle. |
+| **TV settings > Screen saver** | Choose **Sakinah**. Android, not the launcher, starts it when the TV is idle. Some TVs then open Sakinah's settings; press Back. |
 
 1. Install the APK (see [Quick start](#quick-start)).
 2. Press Home and answer the card prompt.
-3. Choose Sakinah as the screensaver: use the **Set Sakinah as the screensaver** row in the app, or the TV's settings.
-   If the TV hides that chooser (some Google TV builds do), run this once from a computer:
+3. Choose Sakinah as the screensaver in the TV's settings, or use the **Set Sakinah as the screensaver** row in the
+   app. If the TV gives the app no way to open that chooser (the Mi TV Stick does not, although its own Settings has
+   it), the row shows the command below instead. If the TV hides the chooser itself (some Google TV builds do), run
+   this once from a computer:
    ```sh
    adb shell 'settings put secure screensaver_components io.github.pridmy.sakinah/.SakinahDream; settings put secure screensaver_enabled 1'
    ```
@@ -212,14 +216,23 @@ third-party libraries. Bundled fonts: IBM Plex Sans Arabic, Tajawal, Noto Kufi A
 There is no automated test suite and no CI yet; changes are checked by building and by running the app. Lint reports two
 `Range` errors in `Locator.java` (a `NaN` placeholder); they are known false positives and do not fail the build.
 
+## Tested on
+
+Version 1.1.0 on a Xiaomi Mi TV Stick (Android TV 9, 1920×1080), installed with ADB next to other screensavers.
+
+| Status | What |
+|---|---|
+| Tested successfully | Install over ADB. Sakinah listed in **Settings > Device Preferences > Screen saver** and selected there. The screensaver started from **Start now** and after the TV's idle timeout (5 minutes), exited with Back or OK, and started again. Clock, Hijri and Gregorian dates, dhikr, prayer times with the Jumu'ah countdown, and weather loaded live. Arabic (right to left), English, Turkish and Bengali on screen, with the city name in the chosen language. Settings screen and Preview. No crash or ANR in the log during these runs. |
+| Tested with a local simulation only | Failed requests: HTTP errors, a timeout, an empty or invalid answer and a short month, simulated in-process with Robolectric in a local harness that is not part of this repository, without cutting the TV's network. Nothing is cached or shown from a failed answer, the cached month and last weather are kept, and a later good answer is used. |
+| Not tested | The physical remote (keys were sent with ADB). The other 8 languages on the TV. Automatic city detection and city search on the TV. A real loss of network on the TV. Long runs (hours). Google TV and other devices. |
+
 ## Limitations
 
 - No published release: build from source.
-- Version 1.1.0 has been built and rendered off-device but not yet installed on a TV. The earlier build ran on a Xiaomi
-  Mi TV Stick (Android TV 9).
 - IP location is approximate (city level at best) and can be wrong behind a VPN. If everything fails, Makkah is used.
 - Prayer times need an internet connection the first time each month; after that they work offline.
 - Urdu is set in Plex Sans Arabic, not in a Nastaliq face.
+- Calculation method names are shown in Arabic when the language is Arabic and in English for every other language.
 - Translations are unreviewed (see [Languages](#languages)).
 
 ## For CleanYourTV maintainers
@@ -237,8 +250,8 @@ Sakinah is an independent MIT project that can be added under `addons/sakinah/` 
 - Suggested table row: *Prayer times, dates, adhkar and weather as a calm screensaver, in 12 languages (Aladhan and
   Open-Meteo, no key)*; permissions `INTERNET`, coarse location (only for the automatic city).
 
-Before a pull request: the add-on rules ask for a screenshot from a real TV and a "Tested on" line for a real TV. The image
-above is a render and 1.1.0 has not been installed on a TV yet, so both will be replaced first.
+Before a pull request: the add-on rules ask for a screenshot from a real TV and a "Tested on" line for a real TV. Both
+are above ([Screenshots](#screenshots), [Tested on](#tested-on)); the physical remote has not been tested yet.
 
 ## Contributing
 

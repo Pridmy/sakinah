@@ -73,8 +73,14 @@ final class Config {
     static Place place(Context c) {
         SharedPreferences p = p(c);
         if (!autoLocation(c) && p.contains("m_lat")) {
-            return new Place(Double.longBitsToDouble(p.getLong("m_lat", 0)), Double.longBitsToDouble(p.getLong("m_lon", 0)),
-                    p.getString("m_name", ""));
+            double lat = Double.longBitsToDouble(p.getLong("m_lat", 0)), lon = Double.longBitsToDouble(p.getLong("m_lon", 0));
+            String name = p.getString("m_name", "");
+            // The built-in Makkah choice stores its name in the language of that moment; show it in the current one.
+            if (lat == MAKKAH_LAT && lon == MAKKAH_LON) {
+                java.util.Map<String, String> names = Lang.makkahNames(c);
+                if (names.containsValue(name)) name = names.get(lang(c));
+            }
+            return new Place(lat, lon, name);
         }
         if (autoLocation(c) && p.contains("a_lat")) {
             return new Place(Double.longBitsToDouble(p.getLong("a_lat", 0)), Double.longBitsToDouble(p.getLong("a_lon", 0)),
