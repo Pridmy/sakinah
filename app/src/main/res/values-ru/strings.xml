@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle">Настройки заставки</string>
+    <string name="sec_location">Местоположение</string>
+    <string name="row_city">Город</string>
+    <string name="row_detected">Определённое местоположение</string>
+    <string name="auto">Авто</string>
+    <string name="not_detected">Ещё не определено · нажмите, чтобы определить</string>
+    <string name="src_device">местоположение устройства</string>
+    <string name="src_ip">по интернет-адресу (IP)</string>
+    <string name="press_refresh">нажмите для обновления</string>
+    <string name="sec_prayer">Время намаза</string>
+    <string name="row_method">Метод расчёта</string>
+    <string name="sec_appearance">Оформление</string>
+    <string name="row_language">Язык</string>
+    <string name="row_font">Шрифт</string>
+    <string name="sec_show">Что показывать</string>
+    <string name="t_clock">Часы</string>
+    <string name="t_hijri">Дата по хиджре</string>
+    <string name="t_greg">Григорианская дата</string>
+    <string name="t_adhkar">Азкары</string>
+    <string name="t_prayers">Время намаза и обратный отсчёт</string>
+    <string name="t_weather">Погода</string>
+    <string name="sec_try">Попробовать</string>
+    <string name="row_preview">Предпросмотр заставки</string>
+    <string name="preview_hint">нажмите любую кнопку для выхода</string>
+    <string name="row_set">Сделать Sakinah заставкой</string>
+    <string name="set_hint">открывает системные настройки заставки</string>
+    <string name="footer">Данные: Aladhan (время намаза) · Open-Meteo (погода, поиск города) · ipwho.is (местоположение по IP)</string>
+    <string name="on">Вкл.</string>
+    <string name="off">Выкл.</string>
+    <string name="city_auto">Автоматически (рекомендуется)</string>
+    <string name="city_search">Найти город…</string>
+    <string name="city_coords">Ввести широту / долготу…</string>
+    <string name="hint_city">Название города</string>
+    <string name="dlg_search">Поиск города</string>
+    <string name="btn_search">Найти</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_ok">ОК</string>
+    <string name="toast_searching">Поиск…</string>
+    <string name="toast_offline">Нет подключения к интернету</string>
+    <string name="toast_none">Ничего не найдено</string>
+    <string name="dlg_pick">Выберите город</string>
+    <string name="dlg_coords">Координаты</string>
+    <string name="hint_name">Название (необязательно)</string>
+    <string name="hint_lat">Широта, например 21.4225</string>
+    <string name="hint_lon">Долгота, например 39.8262</string>
+    <string name="toast_bad_coords">Неверные координаты</string>
+    <string name="toast_detecting">Определение местоположения…</string>
+    <string name="toast_detect_failed">Не удалось определить местоположение; используется Мекка</string>
+    <string name="toast_font_missing">Файл шрифта не найден. Поместите его сюда: %1$s</string>
+    <string name="dlg_set_title">Настроить заставку</string>
+    <string name="dlg_set_msg">Это устройство скрывает настройку заставки. На компьютере выполните:\n\n%1$s</string>
+    <string name="first_auto">Определить мой город автоматически (рекомендуется)</string>
+    <string name="first_makkah">Использовать Мекку</string>
+    <string name="first_title">Добро пожаловать в Sakinah — выберите город</string>
+    <string name="makkah">Мекка</string>
+    <string name="lang_system">Язык системы</string>
+    <string name="font_system">Системный шрифт</string>
+    <string name="font_custom">Мой шрифт (fonts/custom.ttf или .otf)</string>
+    <string name="prayer_fajr">Фаджр</string>
+    <string name="prayer_dhuhr">Зухр</string>
+    <string name="prayer_asr">Аср</string>
+    <string name="prayer_maghrib">Магриб</string>
+    <string name="prayer_isha">Иша</string>
+    <string name="prayer_jumuah">Джума</string>
+    <string name="countdown_fmt">%1$s через %2$s</string>
+    <string name="highlow_fmt">Макс. %1$s   Мин. %2$s</string>
+    <string name="fmt_greg">%1$s %2$s %3$s г.</string>
+    <string name="fmt_hijri">%1$s %2$s %3$s г. х.</string>
+    <string name="fmt_weekday_date">%1$s, %2$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="wx_sunny">Солнечно</string>
+    <string name="wx_clear">Ясно</string>
+    <string name="wx_mostly_sunny">Преимущественно солнечно</string>
+    <string name="wx_mostly_clear">Преимущественно ясно</string>
+    <string name="wx_partly_cloudy">Переменная облачность</string>
+    <string name="wx_cloudy">Облачно</string>
+    <string name="wx_fog">Туман</string>
+    <string name="wx_drizzle">Морось</string>
+    <string name="wx_rain">Дождь</string>
+    <string name="wx_snow">Снег</string>
+    <string name="wx_showers">Ливни</string>
+    <string name="wx_snow_showers">Снежные заряды</string>
+    <string name="wx_thunderstorm">Гроза</string>
+    <string-array name="adhkar_meanings">
+        <item>Пречист Аллах и хвала Ему; пречист Аллах Великий</item>
+        <item>Нет бога, кроме одного Аллаха, у Которого нет сотоварища. Ему принадлежит власть, и Ему хвала, и Он всё может</item>
+        <item>Прошу прощения у Аллаха и приношу Ему покаяние</item>
+        <item>О Аллах, благослови и приветствуй нашего Пророка Мухаммада</item>
+        <item>Нет мощи и силы ни у кого, кроме Аллаха</item>
+        <item>Пречист Аллах, хвала Аллаху, нет бога, кроме Аллаха, Аллах велик</item>
+        <item>Достаточно мне Аллаха; нет бога, кроме Него. На Него я уповаю, и Он — Господь великого Трона</item>
+        <item>Господи, прости меня и прими моё покаяние; поистине, Ты — Принимающий покаяние, Милосердный</item>
+        <item>О Живой, о Вечносущий, по Твоей милости прошу о помощи</item>
+        <item>Я доволен Аллахом как Господом, исламом как религией и Мухаммадом как Пророком</item>
+        <item>О Аллах, помоги мне поминать Тебя, благодарить Тебя и хорошо поклоняться Тебе</item>
+        <item>Пречист Аллах и хвала Ему — числом Его творений, по Его благоволению, весом Его Трона и чернилами Его слов</item>
+    </string-array>
+</resources>

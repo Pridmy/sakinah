@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle">Ekran koruyucu ayarları</string>
+    <string name="sec_location">Konum</string>
+    <string name="row_city">Şehir</string>
+    <string name="row_detected">Algılanan konum</string>
+    <string name="auto">Otomatik</string>
+    <string name="not_detected">Henüz algılanmadı · şimdi algılamak için basın</string>
+    <string name="src_device">cihaz konumu</string>
+    <string name="src_ip">internet adresinden (IP)</string>
+    <string name="press_refresh">yenilemek için basın</string>
+    <string name="sec_prayer">Namaz vakitleri</string>
+    <string name="row_method">Hesaplama yöntemi</string>
+    <string name="sec_appearance">Görünüm</string>
+    <string name="row_language">Dil</string>
+    <string name="row_font">Yazı tipi</string>
+    <string name="sec_show">Gösterilecekler</string>
+    <string name="t_clock">Saat</string>
+    <string name="t_hijri">Hicri tarih</string>
+    <string name="t_greg">Miladi tarih</string>
+    <string name="t_adhkar">Zikirler</string>
+    <string name="t_prayers">Namaz vakitleri ve geri sayım</string>
+    <string name="t_weather">Hava durumu</string>
+    <string name="sec_try">Dene</string>
+    <string name="row_preview">Ekran koruyucuyu önizle</string>
+    <string name="preview_hint">çıkmak için herhangi bir tuşa basın</string>
+    <string name="row_set">Sakinah\'ı ekran koruyucu yap</string>
+    <string name="set_hint">sistemin ekran koruyucu ayarlarını açar</string>
+    <string name="footer">Veriler: Aladhan (namaz vakitleri) · Open-Meteo (hava durumu, şehir arama) · ipwho.is (IP ile konum)</string>
+    <string name="on">Açık</string>
+    <string name="off">Kapalı</string>
+    <string name="city_auto">Otomatik (önerilen)</string>
+    <string name="city_search">Şehir ara…</string>
+    <string name="city_coords">Enlem / boylam gir…</string>
+    <string name="hint_city">Şehir adı</string>
+    <string name="dlg_search">Şehir ara</string>
+    <string name="btn_search">Ara</string>
+    <string name="btn_cancel">İptal</string>
+    <string name="btn_save">Kaydet</string>
+    <string name="btn_ok">Tamam</string>
+    <string name="toast_searching">Aranıyor…</string>
+    <string name="toast_offline">İnternete bağlanılamadı</string>
+    <string name="toast_none">Sonuç yok</string>
+    <string name="dlg_pick">Şehri seçin</string>
+    <string name="dlg_coords">Koordinatlar</string>
+    <string name="hint_name">Ad (isteğe bağlı)</string>
+    <string name="hint_lat">Enlem, örn. 21.4225</string>
+    <string name="hint_lon">Boylam, örn. 39.8262</string>
+    <string name="toast_bad_coords">Geçersiz koordinatlar</string>
+    <string name="toast_detecting">Konum algılanıyor…</string>
+    <string name="toast_detect_failed">Konum algılanamadı; Mekke kullanılıyor</string>
+    <string name="toast_font_missing">Yazı tipi dosyası bulunamadı. Buraya koyun: %1$s</string>
+    <string name="dlg_set_title">Ekran koruyucuyu ayarla</string>
+    <string name="dlg_set_msg">Bu cihaz ekran koruyucu ayarını gizliyor. Bir bilgisayardan şunu çalıştırın:\n\n%1$s</string>
+    <string name="first_auto">Şehrimi otomatik algıla (önerilen)</string>
+    <string name="first_makkah">Mekke\'yi kullan</string>
+    <string name="first_title">Sakinah\'a hoş geldiniz — şehrinizi seçin</string>
+    <string name="makkah">Mekke</string>
+    <string name="lang_system">Sistem dili</string>
+    <string name="font_system">Sistem yazı tipi</string>
+    <string name="font_custom">Kendi yazı tipim (fonts/custom.ttf veya .otf)</string>
+    <string name="prayer_fajr">Sabah</string>
+    <string name="prayer_dhuhr">Öğle</string>
+    <string name="prayer_asr">İkindi</string>
+    <string name="prayer_maghrib">Akşam</string>
+    <string name="prayer_isha">Yatsı</string>
+    <string name="prayer_jumuah">Cuma</string>
+    <string name="countdown_fmt">%1$s vaktine %2$s</string>
+    <string name="highlow_fmt">En yüksek %1$s   En düşük %2$s</string>
+    <string name="fmt_greg">%1$s %2$s %3$s</string>
+    <string name="fmt_hijri">%1$s %2$s %3$s H</string>
+    <string name="fmt_weekday_date">%1$s, %2$s</string>
+    <string name="am">ÖÖ</string>
+    <string name="pm">ÖS</string>
+    <string name="wx_sunny">Güneşli</string>
+    <string name="wx_clear">Açık</string>
+    <string name="wx_mostly_sunny">Çoğunlukla güneşli</string>
+    <string name="wx_mostly_clear">Çoğunlukla açık</string>
+    <string name="wx_partly_cloudy">Parçalı bulutlu</string>
+    <string name="wx_cloudy">Bulutlu</string>
+    <string name="wx_fog">Sisli</string>
+    <string name="wx_drizzle">Çiseleme</string>
+    <string name="wx_rain">Yağmurlu</string>
+    <string name="wx_snow">Karlı</string>
+    <string name="wx_showers">Sağanak</string>
+    <string name="wx_snow_showers">Kar sağanağı</string>
+    <string name="wx_thunderstorm">Gök gürültülü fırtına</string>
+    <string-array name="adhkar_meanings">
+        <item>Allah\'ı hamdiyle tesbih ederim; yüce Allah\'ı tesbih ederim</item>
+        <item>Allah\'tan başka ilah yoktur; O tektir, ortağı yoktur. Mülk O\'nundur, hamd O\'nadır ve O her şeye kadirdir</item>
+        <item>Allah\'tan bağışlanma dilerim ve O\'na tövbe ederim</item>
+        <item>Allah\'ım, Peygamberimiz Muhammed\'e salat ve selam eyle</item>
+        <item>Güç ve kuvvet ancak Allah\'ın yardımıyladır</item>
+        <item>Allah\'ı tesbih ederim, hamd Allah\'a aittir, Allah\'tan başka ilah yoktur, Allah en büyüktür</item>
+        <item>Allah bana yeter; O\'ndan başka ilah yoktur. Ben yalnız O\'na dayandım ve O, yüce Arş\'ın Rabbidir</item>
+        <item>Rabbim, beni bağışla ve tövbemi kabul et; sen tövbeleri çok kabul eden ve çok merhamet edensin</item>
+        <item>Ey Hayy, ey Kayyûm, rahmetin hürmetine yardım dilerim</item>
+        <item>Rab olarak Allah\'tan, din olarak İslam\'dan, peygamber olarak Muhammed\'den razı oldum</item>
+        <item>Allah\'ım, seni zikretmem, sana şükretmem ve sana güzelce ibadet etmem için bana yardım et</item>
+        <item>Allah\'ı hamdiyle tesbih ederim; yarattıklarının sayısınca, kendi rızası kadar, Arş\'ının ağırlığınca ve kelimelerinin mürekkebi kadar</item>
+    </string-array>
+</resources>

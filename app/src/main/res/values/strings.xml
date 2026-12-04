@@ -1,4 +1,103 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">Sakinah</string>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" tools:ignore="MissingTranslation">Sakinah</string>
+    <string name="subtitle">Screensaver settings</string>
+    <string name="sec_location">Location</string>
+    <string name="row_city">City</string>
+    <string name="row_detected">Detected location</string>
+    <string name="auto">Auto</string>
+    <string name="not_detected">Not detected yet · press to detect now</string>
+    <string name="src_device">device location</string>
+    <string name="src_ip">from the internet address (IP)</string>
+    <string name="press_refresh">press to refresh</string>
+    <string name="sec_prayer">Prayer times</string>
+    <string name="row_method">Calculation method</string>
+    <string name="sec_appearance">Appearance</string>
+    <string name="row_language">Language</string>
+    <string name="row_font">Font</string>
+    <string name="sec_show">What to show</string>
+    <string name="t_clock">Clock</string>
+    <string name="t_hijri">Hijri date</string>
+    <string name="t_greg">Gregorian date</string>
+    <string name="t_adhkar">Adhkar</string>
+    <string name="t_prayers">Prayer times and countdown</string>
+    <string name="t_weather">Weather</string>
+    <string name="sec_try">Try it</string>
+    <string name="row_preview">Preview the screensaver</string>
+    <string name="preview_hint">press any button to exit</string>
+    <string name="row_set">Set Sakinah as the screensaver</string>
+    <string name="set_hint">opens the system screensaver settings</string>
+    <string name="footer">Data: Aladhan (prayer times) · Open-Meteo (weather, city search) · ipwho.is (IP location)</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="city_auto">Automatic (recommended)</string>
+    <string name="city_search">Search for a city…</string>
+    <string name="city_coords">Enter latitude / longitude…</string>
+    <string name="hint_city">City name</string>
+    <string name="dlg_search">Search for a city</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_ok">OK</string>
+    <string name="toast_searching">Searching…</string>
+    <string name="toast_offline">Could not reach the internet</string>
+    <string name="toast_none">No results</string>
+    <string name="dlg_pick">Pick the city</string>
+    <string name="dlg_coords">Coordinates</string>
+    <string name="hint_name">Name (optional)</string>
+    <string name="hint_lat">Latitude, e.g. 21.4225</string>
+    <string name="hint_lon">Longitude, e.g. 39.8262</string>
+    <string name="toast_bad_coords">Invalid coordinates</string>
+    <string name="toast_detecting">Detecting location…</string>
+    <string name="toast_detect_failed">Could not detect the location; using Makkah</string>
+    <string name="toast_font_missing">Font file not found. Put it here: %1$s</string>
+    <string name="dlg_set_title">Set the screensaver</string>
+    <string name="dlg_set_msg">This device hides the screensaver setting. From a computer run:\n\n%1$s</string>
+    <string name="first_auto">Detect my city automatically (recommended)</string>
+    <string name="first_makkah">Use Makkah</string>
+    <string name="first_title">Welcome to Sakinah — choose your city</string>
+    <string name="makkah">Makkah</string>
+    <string name="lang_system">System default</string>
+    <string name="font_system">System default</string>
+    <string name="font_custom">My own font (fonts/custom.ttf or .otf)</string>
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+    <string name="prayer_jumuah">Jumu\'ah</string>
+    <string name="countdown_fmt">%1$s in %2$s</string>
+    <string name="highlow_fmt">H %1$s   L %2$s</string>
+    <string name="fmt_greg">%1$s %2$s %3$s</string>
+    <string name="fmt_hijri">%1$s %2$s %3$s AH</string>
+    <string name="fmt_weekday_date">%1$s, %2$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="wx_sunny">Sunny</string>
+    <string name="wx_clear">Clear</string>
+    <string name="wx_mostly_sunny">Mostly sunny</string>
+    <string name="wx_mostly_clear">Mostly clear</string>
+    <string name="wx_partly_cloudy">Partly cloudy</string>
+    <string name="wx_cloudy">Cloudy</string>
+    <string name="wx_fog">Fog</string>
+    <string name="wx_drizzle">Drizzle</string>
+    <string name="wx_rain">Rain</string>
+    <string name="wx_snow">Snow</string>
+    <string name="wx_showers">Showers</string>
+    <string name="wx_snow_showers">Snow showers</string>
+    <string name="wx_thunderstorm">Thunderstorm</string>
+    <string-array name="adhkar_meanings" tools:ignore="MissingTranslation">
+        <item>Glory and praise be to Allah; glory be to Allah, the Almighty</item>
+        <item>There is no god but Allah alone, with no partner; His is the dominion and His the praise, and He has power over all things</item>
+        <item>I seek Allah\'s forgiveness and turn to Him in repentance</item>
+        <item>O Allah, send prayers and peace upon our Prophet Muhammad</item>
+        <item>There is no power and no strength except with Allah</item>
+        <item>Glory be to Allah, praise be to Allah, there is no god but Allah, Allah is the Greatest</item>
+        <item>Allah is enough for me; there is no god but Him. In Him I trust, and He is Lord of the Mighty Throne</item>
+        <item>My Lord, forgive me and accept my repentance; You are the Accepting of repentance, the Merciful</item>
+        <item>O Ever-Living, O Sustainer, in Your mercy I seek relief</item>
+        <item>I am pleased with Allah as my Lord, Islam as my religion, and Muhammad as my Prophet</item>
+        <item>O Allah, help me remember You, thank You, and worship You well</item>
+        <item>Glory and praise be to Allah, as many as His creation, as pleases Him, as weighs His Throne, and as the ink of His words</item>
+    </string-array>
 </resources>

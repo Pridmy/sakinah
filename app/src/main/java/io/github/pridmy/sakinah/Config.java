@@ -41,23 +41,19 @@ final class Config {
     }
 
     static SharedPreferences p(Context c) {
-        return c.getApplicationContext().getSharedPreferences(PREFS, Context.MODE_PRIVATE);
+        Context app = c.getApplicationContext();
+        return (app != null ? app : c).getSharedPreferences(PREFS, Context.MODE_PRIVATE);
     }
 
-    static String lang(Context c) {
-        String l = p(c).getString("lang", null);
-        if (l != null) return l;
-        return "ar".equals(Locale.getDefault().getLanguage()) ? "ar" : "en";
-    }
-
-    static boolean ar(Context c) { return "ar".equals(lang(c)); }
+    /** The language in use: the one chosen in the settings, else the system's if the app has it, else English. */
+    static String lang(Context c) { return Lang.resolve(c); }
 
     static boolean flag(Context c, String key) { return p(c).getBoolean(key, true); }
 
     static int method(Context c) { return p(c).getInt("method", 4); }
 
     static String methodName(Context c, int id) {
-        for (Object[] m : METHODS) if ((Integer) m[0] == id) return (String) m[ar(c) ? 2 : 1];
+        for (Object[] m : METHODS) if ((Integer) m[0] == id) return (String) m["ar".equals(lang(c)) ? 2 : 1];
         return "#" + id;
     }
 
@@ -84,7 +80,7 @@ final class Config {
             return new Place(Double.longBitsToDouble(p.getLong("a_lat", 0)), Double.longBitsToDouble(p.getLong("a_lon", 0)),
                     p.getString("a_name", ""));
         }
-        return new Place(MAKKAH_LAT, MAKKAH_LON, ar(c) ? "مكة المكرمة" : "Makkah");
+        return new Place(MAKKAH_LAT, MAKKAH_LON, Lang.str(c, R.string.makkah));
     }
 
     static void setManual(Context c, double lat, double lon, String name) {

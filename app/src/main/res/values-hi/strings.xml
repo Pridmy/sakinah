@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle">स्क्रीनसेवर सेटिंग्स</string>
+    <string name="sec_location">स्थान</string>
+    <string name="row_city">शहर</string>
+    <string name="row_detected">पता लगाया गया स्थान</string>
+    <string name="auto">ऑटो</string>
+    <string name="not_detected">अभी पता नहीं चला · अभी पता लगाने के लिए दबाएँ</string>
+    <string name="src_device">डिवाइस का स्थान</string>
+    <string name="src_ip">इंटरनेट पते (IP) से</string>
+    <string name="press_refresh">रीफ़्रेश करने के लिए दबाएँ</string>
+    <string name="sec_prayer">नमाज़ के समय</string>
+    <string name="row_method">गणना की विधि</string>
+    <string name="sec_appearance">रूप-रंग</string>
+    <string name="row_language">भाषा</string>
+    <string name="row_font">फ़ॉन्ट</string>
+    <string name="sec_show">क्या दिखाएँ</string>
+    <string name="t_clock">घड़ी</string>
+    <string name="t_hijri">हिजरी तारीख़</string>
+    <string name="t_greg">ग्रेगोरियन तारीख़</string>
+    <string name="t_adhkar">अज़कार</string>
+    <string name="t_prayers">नमाज़ के समय और काउंटडाउन</string>
+    <string name="t_weather">मौसम</string>
+    <string name="sec_try">आज़माएँ</string>
+    <string name="row_preview">स्क्रीनसेवर का पूर्वावलोकन</string>
+    <string name="preview_hint">बाहर निकलने के लिए कोई भी बटन दबाएँ</string>
+    <string name="row_set">Sakinah को स्क्रीनसेवर बनाएँ</string>
+    <string name="set_hint">सिस्टम की स्क्रीनसेवर सेटिंग्स खोलता है</string>
+    <string name="footer">डेटा: Aladhan (नमाज़ के समय) · Open-Meteo (मौसम, शहर खोज) · ipwho.is (IP से स्थान)</string>
+    <string name="on">चालू</string>
+    <string name="off">बंद</string>
+    <string name="city_auto">स्वचालित (अनुशंसित)</string>
+    <string name="city_search">शहर खोजें…</string>
+    <string name="city_coords">अक्षांश / देशांतर दर्ज करें…</string>
+    <string name="hint_city">शहर का नाम</string>
+    <string name="dlg_search">शहर खोजें</string>
+    <string name="btn_search">खोजें</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="btn_save">सहेजें</string>
+    <string name="btn_ok">ठीक है</string>
+    <string name="toast_searching">खोज रहे हैं…</string>
+    <string name="toast_offline">इंटरनेट से कनेक्ट नहीं हो सका</string>
+    <string name="toast_none">कोई परिणाम नहीं</string>
+    <string name="dlg_pick">शहर चुनें</string>
+    <string name="dlg_coords">निर्देशांक</string>
+    <string name="hint_name">नाम (वैकल्पिक)</string>
+    <string name="hint_lat">अक्षांश, जैसे 21.4225</string>
+    <string name="hint_lon">देशांतर, जैसे 39.8262</string>
+    <string name="toast_bad_coords">अमान्य निर्देशांक</string>
+    <string name="toast_detecting">स्थान का पता लगाया जा रहा है…</string>
+    <string name="toast_detect_failed">स्थान का पता नहीं चला; मक्का का उपयोग हो रहा है</string>
+    <string name="toast_font_missing">फ़ॉन्ट फ़ाइल नहीं मिली। इसे यहाँ रखें: %1$s</string>
+    <string name="dlg_set_title">स्क्रीनसेवर सेट करें</string>
+    <string name="dlg_set_msg">यह डिवाइस स्क्रीनसेवर सेटिंग छिपाता है। कंप्यूटर से यह चलाएँ:\n\n%1$s</string>
+    <string name="first_auto">मेरा शहर अपने-आप पता लगाएँ (अनुशंसित)</string>
+    <string name="first_makkah">मक्का का उपयोग करें</string>
+    <string name="first_title">Sakinah में आपका स्वागत है — अपना शहर चुनें</string>
+    <string name="makkah">मक्का</string>
+    <string name="lang_system">सिस्टम की भाषा</string>
+    <string name="font_system">सिस्टम फ़ॉन्ट</string>
+    <string name="font_custom">मेरा अपना फ़ॉन्ट (fonts/custom.ttf या .otf)</string>
+    <string name="prayer_fajr">फ़ज्र</string>
+    <string name="prayer_dhuhr">ज़ुहर</string>
+    <string name="prayer_asr">अस्र</string>
+    <string name="prayer_maghrib">मग़रिब</string>
+    <string name="prayer_isha">इशा</string>
+    <string name="prayer_jumuah">जुमा</string>
+    <string name="countdown_fmt">%1$s में %2$s बाकी</string>
+    <string name="highlow_fmt">अधिकतम %1$s   न्यूनतम %2$s</string>
+    <string name="fmt_greg">%1$s %2$s %3$s</string>
+    <string name="fmt_hijri">%1$s %2$s %3$s हि.</string>
+    <string name="fmt_weekday_date">%1$s, %2$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="wx_sunny">धूप</string>
+    <string name="wx_clear">साफ़</string>
+    <string name="wx_mostly_sunny">ज़्यादातर धूप</string>
+    <string name="wx_mostly_clear">ज़्यादातर साफ़</string>
+    <string name="wx_partly_cloudy">आंशिक रूप से बादल</string>
+    <string name="wx_cloudy">बादल छाए</string>
+    <string name="wx_fog">कोहरा</string>
+    <string name="wx_drizzle">बूँदाबाँदी</string>
+    <string name="wx_rain">बारिश</string>
+    <string name="wx_snow">बर्फ़बारी</string>
+    <string name="wx_showers">बौछारें</string>
+    <string name="wx_snow_showers">बर्फ़ की बौछारें</string>
+    <string name="wx_thunderstorm">गरज के साथ तूफ़ान</string>
+    <string-array name="adhkar_meanings">
+        <item>अल्लाह पवित्र है और उसी की प्रशंसा है; महान अल्लाह पवित्र है</item>
+        <item>अल्लाह के सिवा कोई पूज्य नहीं, वह अकेला है, उसका कोई साझी नहीं। राज्य उसी का है, प्रशंसा उसी के लिए है, और वह हर चीज़ पर सामर्थ्य रखता है</item>
+        <item>मैं अल्लाह से क्षमा माँगता हूँ और उसी की ओर तौबा करता हूँ</item>
+        <item>ऐ अल्लाह! हमारे नबी मुहम्मद पर दरूद और सलाम भेज</item>
+        <item>अल्लाह के बिना न कोई शक्ति है और न कोई सामर्थ्य</item>
+        <item>अल्लाह पवित्र है, सारी प्रशंसा अल्लाह के लिए है, अल्लाह के सिवा कोई पूज्य नहीं, अल्लाह सबसे बड़ा है</item>
+        <item>मुझे अल्लाह ही काफ़ी है, उसके सिवा कोई पूज्य नहीं। मैंने उसी पर भरोसा किया, और वही महान अर्श का रब है</item>
+        <item>मेरे रब! मुझे क्षमा कर दे और मेरी तौबा क़बूल कर; बेशक तू तौबा क़बूल करने वाला, अत्यंत दयालु है</item>
+        <item>ऐ हमेशा जीवित रहने वाले, ऐ सबको थामने वाले! तेरी रहमत के सहारे मैं मदद माँगता हूँ</item>
+        <item>मैं अल्लाह को रब मानकर, इस्लाम को दीन मानकर और मुहम्मद को नबी मानकर राज़ी हूँ</item>
+        <item>ऐ अल्लाह! अपना ज़िक्र करने, तेरा शुक्र अदा करने और अच्छे ढंग से तेरी इबादत करने में मेरी मदद कर</item>
+        <item>अल्लाह पवित्र है और उसी की प्रशंसा है — उसकी सृष्टि की गिनती के बराबर, उसकी प्रसन्नता के अनुसार, उसके अर्श के वज़न के बराबर और उसके कलिमात की स्याही के बराबर</item>
+    </string-array>
+</resources>

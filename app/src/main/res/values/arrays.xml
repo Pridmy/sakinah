@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Hijri month names, used for English (and, in values-ar, Arabic). Other languages use the platform's names. -->
+    <string-array name="hijri_months" tools:ignore="MissingTranslation">
+        <item>Muharram</item>
+        <item>Safar</item>
+        <item>Rabi\' al-awwal</item>
+        <item>Rabi\' al-thani</item>
+        <item>Jumada al-awwal</item>
+        <item>Jumada al-thani</item>
+        <item>Rajab</item>
+        <item>Sha\'ban</item>
+        <item>Ramadan</item>
+        <item>Shawwal</item>
+        <item>Dhu al-Qi\'dah</item>
+        <item>Dhu al-Hijjah</item>
+    </string-array>
+    <!-- The adhkar are always shown in Arabic; their meanings are in strings.xml (adhkar_meanings) per language. -->
+    <string-array name="adhkar_ar" translatable="false">
+        <item>سبحان الله وبحمده، سبحان الله العظيم</item>
+        <item>لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير</item>
+        <item>أستغفر الله وأتوب إليه</item>
+        <item>اللهم صلِّ وسلم على نبينا محمد</item>
+        <item>لا حول ولا قوة إلا بالله</item>
+        <item>سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر</item>
+        <item>حسبي الله لا إله إلا هو، عليه توكلت وهو رب العرش العظيم</item>
+        <item>رب اغفر لي وتب عليَّ، إنك أنت التواب الرحيم</item>
+        <item>يا حي يا قيوم، برحمتك أستغيث</item>
+        <item>رضيت بالله ربًّا، وبالإسلام دينًا، وبمحمد ﷺ نبيًّا</item>
+        <item>اللهم أعني على ذكرك وشكرك وحسن عبادتك</item>
+        <item>سبحان الله وبحمده، عدد خلقه ورضا نفسه وزنة عرشه ومداد كلماته</item>
+    </string-array>
+</resources>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle">Tetapan penyelamat skrin</string>
+    <string name="sec_location">Lokasi</string>
+    <string name="row_city">Bandar</string>
+    <string name="row_detected">Lokasi dikesan</string>
+    <string name="auto">Auto</string>
+    <string name="not_detected">Belum dikesan · tekan untuk mengesan sekarang</string>
+    <string name="src_device">lokasi peranti</string>
+    <string name="src_ip">daripada alamat internet (IP)</string>
+    <string name="press_refresh">tekan untuk segarkan</string>
+    <string name="sec_prayer">Waktu solat</string>
+    <string name="row_method">Kaedah pengiraan</string>
+    <string name="sec_appearance">Penampilan</string>
+    <string name="row_language">Bahasa</string>
+    <string name="row_font">Fon</string>
+    <string name="sec_show">Apa yang dipaparkan</string>
+    <string name="t_clock">Jam</string>
+    <string name="t_hijri">Tarikh Hijrah</string>
+    <string name="t_greg">Tarikh Masihi</string>
+    <string name="t_adhkar">Zikir</string>
+    <string name="t_prayers">Waktu solat dan kiraan detik</string>
+    <string name="t_weather">Cuaca</string>
+    <string name="sec_try">Cuba</string>
+    <string name="row_preview">Pratonton penyelamat skrin</string>
+    <string name="preview_hint">tekan mana-mana butang untuk keluar</string>
+    <string name="row_set">Tetapkan Sakinah sebagai penyelamat skrin</string>
+    <string name="set_hint">membuka tetapan penyelamat skrin sistem</string>
+    <string name="footer">Data: Aladhan (waktu solat) · Open-Meteo (cuaca, carian bandar) · ipwho.is (lokasi melalui IP)</string>
+    <string name="on">Hidup</string>
+    <string name="off">Mati</string>
+    <string name="city_auto">Automatik (disyorkan)</string>
+    <string name="city_search">Cari bandar…</string>
+    <string name="city_coords">Masukkan latitud / longitud…</string>
+    <string name="hint_city">Nama bandar</string>
+    <string name="dlg_search">Cari bandar</string>
+    <string name="btn_search">Cari</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_ok">OK</string>
+    <string name="toast_searching">Mencari…</string>
+    <string name="toast_offline">Tidak dapat menyambung ke internet</string>
+    <string name="toast_none">Tiada hasil</string>
+    <string name="dlg_pick">Pilih bandar</string>
+    <string name="dlg_coords">Koordinat</string>
+    <string name="hint_name">Nama (pilihan)</string>
+    <string name="hint_lat">Latitud, cth. 21.4225</string>
+    <string name="hint_lon">Longitud, cth. 39.8262</string>
+    <string name="toast_bad_coords">Koordinat tidak sah</string>
+    <string name="toast_detecting">Mengesan lokasi…</string>
+    <string name="toast_detect_failed">Lokasi tidak dapat dikesan; menggunakan Makkah</string>
+    <string name="toast_font_missing">Fail fon tidak ditemui. Letakkan di sini: %1$s</string>
+    <string name="dlg_set_title">Tetapkan penyelamat skrin</string>
+    <string name="dlg_set_msg">Peranti ini menyembunyikan tetapan penyelamat skrin. Daripada komputer, jalankan:\n\n%1$s</string>
+    <string name="first_auto">Kesan bandar saya secara automatik (disyorkan)</string>
+    <string name="first_makkah">Guna Makkah</string>
+    <string name="first_title">Selamat datang ke Sakinah — pilih bandar anda</string>
+    <string name="makkah">Makkah</string>
+    <string name="lang_system">Lalai sistem</string>
+    <string name="font_system">Fon sistem</string>
+    <string name="font_custom">Fon saya sendiri (fonts/custom.ttf atau .otf)</string>
+    <string name="prayer_fajr">Subuh</string>
+    <string name="prayer_dhuhr">Zohor</string>
+    <string name="prayer_asr">Asar</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isyak</string>
+    <string name="prayer_jumuah">Jumaat</string>
+    <string name="countdown_fmt">%1$s dalam %2$s</string>
+    <string name="highlow_fmt">Maks %1$s   Min %2$s</string>
+    <string name="fmt_greg">%1$s %2$s %3$s</string>
+    <string name="fmt_hijri">%1$s %2$s %3$s H</string>
+    <string name="fmt_weekday_date">%1$s, %2$s</string>
+    <string name="am">PG</string>
+    <string name="pm">PTG</string>
+    <string name="wx_sunny">Cerah</string>
+    <string name="wx_clear">Cerah</string>
+    <string name="wx_mostly_sunny">Kebanyakannya cerah</string>
+    <string name="wx_mostly_clear">Kebanyakannya cerah</string>
+    <string name="wx_partly_cloudy">Separa mendung</string>
+    <string name="wx_cloudy">Mendung</string>
+    <string name="wx_fog">Berkabus</string>
+    <string name="wx_drizzle">Hujan renyai</string>
+    <string name="wx_rain">Hujan</string>
+    <string name="wx_snow">Salji</string>
+    <string name="wx_showers">Hujan sekejap</string>
+    <string name="wx_snow_showers">Salji sekejap</string>
+    <string name="wx_thunderstorm">Ribut petir</string>
+    <string-array name="adhkar_meanings">
+        <item>Maha Suci Allah dan segala puji bagi-Nya; Maha Suci Allah Yang Maha Agung</item>
+        <item>Tiada tuhan selain Allah Yang Esa, tiada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya segala puji, dan Dia Maha Berkuasa atas segala sesuatu</item>
+        <item>Aku memohon ampun kepada Allah dan bertaubat kepada-Nya</item>
+        <item>Ya Allah, selawat dan salam ke atas Nabi kami Muhammad</item>
+        <item>Tiada daya dan tiada kekuatan melainkan dengan pertolongan Allah</item>
+        <item>Maha Suci Allah, segala puji bagi Allah, tiada tuhan selain Allah, Allah Maha Besar</item>
+        <item>Cukuplah Allah bagiku; tiada tuhan selain Dia. Kepada-Nya aku bertawakal, dan Dia Tuhan Arasy yang agung</item>
+        <item>Ya Tuhanku, ampunkanlah aku dan terimalah taubatku; sesungguhnya Engkaulah Maha Penerima taubat lagi Maha Pengasih</item>
+        <item>Wahai Yang Maha Hidup, wahai Yang Maha Berdiri Sendiri, dengan rahmat-Mu aku memohon pertolongan</item>
+        <item>Aku reda Allah sebagai Tuhanku, Islam sebagai agamaku, dan Muhammad sebagai nabiku</item>
+        <item>Ya Allah, bantulah aku untuk mengingati-Mu, bersyukur kepada-Mu, dan beribadah kepada-Mu dengan baik</item>
+        <item>Maha Suci Allah dan segala puji bagi-Nya, sebanyak bilangan makhluk-Nya, sebanyak keredaan-Nya, seberat Arasy-Nya, dan sebanyak tinta kalimah-Nya</item>
+    </string-array>
+</resources>

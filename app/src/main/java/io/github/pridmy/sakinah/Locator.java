@@ -103,7 +103,7 @@ final class Locator {
     private static String geocoderName(Context c, double lat, double lon) {
         try {
             if (!Geocoder.isPresent()) return null;
-            List<Address> a = new Geocoder(c, new Locale(Config.lang(c))).getFromLocation(lat, lon, 1);
+            List<Address> a = new Geocoder(c, Lang.locale(Config.lang(c))).getFromLocation(lat, lon, 1);
             if (a != null && !a.isEmpty()) {
                 String n = a.get(0).getLocality();
                 if (n == null) n = a.get(0).getSubAdminArea();
@@ -130,7 +130,7 @@ final class Locator {
             JSONObject x = r.getJSONObject(i);
             String detail = x.optString("admin1", "");
             String country = x.optString("country", "");
-            if (!country.isEmpty()) detail = detail.isEmpty() ? country : detail + "، " + country;
+            if (!country.isEmpty()) detail = detail.isEmpty() ? country : detail + (Lang.rtl(Config.lang(c)) ? "، " : ", ") + country;
             out.add(new City(x.getString("name"), detail, x.getDouble("latitude"), x.getDouble("longitude")));
         }
         return out;

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle">স্ক্রিনসেভার সেটিংস</string>
+    <string name="sec_location">অবস্থান</string>
+    <string name="row_city">শহর</string>
+    <string name="row_detected">শনাক্ত করা অবস্থান</string>
+    <string name="auto">স্বয়ংক্রিয়</string>
+    <string name="not_detected">এখনও শনাক্ত হয়নি · এখনই শনাক্ত করতে চাপুন</string>
+    <string name="src_device">ডিভাইসের অবস্থান</string>
+    <string name="src_ip">ইন্টারনেট ঠিকানা (IP) থেকে</string>
+    <string name="press_refresh">রিফ্রেশ করতে চাপুন</string>
+    <string name="sec_prayer">নামাজের সময়</string>
+    <string name="row_method">হিসাবের পদ্ধতি</string>
+    <string name="sec_appearance">চেহারা</string>
+    <string name="row_language">ভাষা</string>
+    <string name="row_font">ফন্ট</string>
+    <string name="sec_show">যা দেখানো হবে</string>
+    <string name="t_clock">ঘড়ি</string>
+    <string name="t_hijri">হিজরি তারিখ</string>
+    <string name="t_greg">ইংরেজি তারিখ</string>
+    <string name="t_adhkar">জিকির</string>
+    <string name="t_prayers">নামাজের সময় ও কাউন্টডাউন</string>
+    <string name="t_weather">আবহাওয়া</string>
+    <string name="sec_try">পরীক্ষা করুন</string>
+    <string name="row_preview">স্ক্রিনসেভারের প্রিভিউ</string>
+    <string name="preview_hint">বের হতে যেকোনো বোতাম চাপুন</string>
+    <string name="row_set">Sakinah-কে স্ক্রিনসেভার করুন</string>
+    <string name="set_hint">সিস্টেমের স্ক্রিনসেভার সেটিংস খোলে</string>
+    <string name="footer">ডেটা: Aladhan (নামাজের সময়) · Open-Meteo (আবহাওয়া, শহর খোঁজা) · ipwho.is (IP থেকে অবস্থান)</string>
+    <string name="on">চালু</string>
+    <string name="off">বন্ধ</string>
+    <string name="city_auto">স্বয়ংক্রিয় (প্রস্তাবিত)</string>
+    <string name="city_search">শহর খুঁজুন…</string>
+    <string name="city_coords">অক্ষাংশ / দ্রাঘিমাংশ লিখুন…</string>
+    <string name="hint_city">শহরের নাম</string>
+    <string name="dlg_search">শহর খুঁজুন</string>
+    <string name="btn_search">খুঁজুন</string>
+    <string name="btn_cancel">বাতিল</string>
+    <string name="btn_save">সংরক্ষণ</string>
+    <string name="btn_ok">ঠিক আছে</string>
+    <string name="toast_searching">খোঁজা হচ্ছে…</string>
+    <string name="toast_offline">ইন্টারনেটে সংযোগ করা যায়নি</string>
+    <string name="toast_none">কোনো ফলাফল নেই</string>
+    <string name="dlg_pick">শহর বেছে নিন</string>
+    <string name="dlg_coords">স্থানাঙ্ক</string>
+    <string name="hint_name">নাম (ঐচ্ছিক)</string>
+    <string name="hint_lat">অক্ষাংশ, যেমন 21.4225</string>
+    <string name="hint_lon">দ্রাঘিমাংশ, যেমন 39.8262</string>
+    <string name="toast_bad_coords">অবৈধ স্থানাঙ্ক</string>
+    <string name="toast_detecting">অবস্থান শনাক্ত করা হচ্ছে…</string>
+    <string name="toast_detect_failed">অবস্থান শনাক্ত করা যায়নি; মক্কা ব্যবহার করা হচ্ছে</string>
+    <string name="toast_font_missing">ফন্ট ফাইল পাওয়া যায়নি। এখানে রাখুন: %1$s</string>
+    <string name="dlg_set_title">স্ক্রিনসেভার সেট করুন</string>
+    <string name="dlg_set_msg">এই ডিভাইস স্ক্রিনসেভার সেটিং লুকিয়ে রাখে। কম্পিউটার থেকে এটি চালান:\n\n%1$s</string>
+    <string name="first_auto">আমার শহর স্বয়ংক্রিয়ভাবে শনাক্ত করুন (প্রস্তাবিত)</string>
+    <string name="first_makkah">মক্কা ব্যবহার করুন</string>
+    <string name="first_title">Sakinah-তে স্বাগতম — আপনার শহর বেছে নিন</string>
+    <string name="makkah">মক্কা</string>
+    <string name="lang_system">সিস্টেমের ভাষা</string>
+    <string name="font_system">সিস্টেম ফন্ট</string>
+    <string name="font_custom">আমার নিজের ফন্ট (fonts/custom.ttf বা .otf)</string>
+    <string name="prayer_fajr">ফজর</string>
+    <string name="prayer_dhuhr">যোহর</string>
+    <string name="prayer_asr">আসর</string>
+    <string name="prayer_maghrib">মাগরিব</string>
+    <string name="prayer_isha">এশা</string>
+    <string name="prayer_jumuah">জুমআ</string>
+    <string name="countdown_fmt">%1$s হতে বাকি %2$s</string>
+    <string name="highlow_fmt">সর্বোচ্চ %1$s   সর্বনিম্ন %2$s</string>
+    <string name="fmt_greg">%1$s %2$s %3$s</string>
+    <string name="fmt_hijri">%1$s %2$s %3$s হি.</string>
+    <string name="fmt_weekday_date">%1$s, %2$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="wx_sunny">রৌদ্রোজ্জ্বল</string>
+    <string name="wx_clear">পরিষ্কার</string>
+    <string name="wx_mostly_sunny">অধিকাংশ রৌদ্রোজ্জ্বল</string>
+    <string name="wx_mostly_clear">অধিকাংশ পরিষ্কার</string>
+    <string name="wx_partly_cloudy">আংশিক মেঘলা</string>
+    <string name="wx_cloudy">মেঘলা</string>
+    <string name="wx_fog">কুয়াশা</string>
+    <string name="wx_drizzle">গুঁড়ি গুঁড়ি বৃষ্টি</string>
+    <string name="wx_rain">বৃষ্টি</string>
+    <string name="wx_snow">তুষারপাত</string>
+    <string name="wx_showers">পশলা বৃষ্টি</string>
+    <string name="wx_snow_showers">তুষারের পশলা</string>
+    <string name="wx_thunderstorm">বজ্রসহ ঝড়</string>
+    <string-array name="adhkar_meanings">
+        <item>আল্লাহ পবিত্র এবং তাঁর প্রশংসা; মহান আল্লাহ পবিত্র</item>
+        <item>আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি এক, তাঁর কোনো শরিক নেই। রাজত্ব তাঁরই, প্রশংসা তাঁরই, এবং তিনি সবকিছুর উপর ক্ষমতাবান</item>
+        <item>আমি আল্লাহর কাছে ক্ষমা চাই এবং তাঁর কাছেই তাওবা করি</item>
+        <item>হে আল্লাহ! আমাদের নবী মুহাম্মদের উপর দরুদ ও সালাম বর্ষণ করুন</item>
+        <item>আল্লাহর সাহায্য ছাড়া কোনো শক্তি নেই, কোনো ক্ষমতা নেই</item>
+        <item>আল্লাহ পবিত্র, সমস্ত প্রশংসা আল্লাহর, আল্লাহ ছাড়া কোনো উপাস্য নেই, আল্লাহ সর্বমহান</item>
+        <item>আল্লাহই আমার জন্য যথেষ্ট; তিনি ছাড়া কোনো উপাস্য নেই। আমি তাঁরই উপর ভরসা করেছি, আর তিনি মহান আরশের রব</item>
+        <item>হে আমার রব! আমাকে ক্ষমা করুন এবং আমার তাওবা কবুল করুন; নিশ্চয়ই আপনি তাওবা কবুলকারী, পরম দয়ালু</item>
+        <item>হে চিরঞ্জীব, হে চিরস্থায়ী! আপনার রহমতের উসিলায় আমি সাহায্য চাই</item>
+        <item>আমি আল্লাহকে রব, ইসলামকে দ্বীন এবং মুহাম্মদকে নবী হিসেবে মেনে সন্তুষ্ট</item>
+        <item>হে আল্লাহ! আপনার জিকির, আপনার শুকরিয়া ও সুন্দরভাবে আপনার ইবাদত করতে আমাকে সাহায্য করুন</item>
+        <item>আল্লাহ পবিত্র এবং তাঁর প্রশংসা — তাঁর সৃষ্টির সংখ্যার সমান, তাঁর সন্তুষ্টি অনুযায়ী, তাঁর আরশের ওজনের সমান এবং তাঁর বাণীসমূহের কালির সমান</item>
+    </string-array>
+</resources>

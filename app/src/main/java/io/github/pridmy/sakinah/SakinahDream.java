@@ -6,6 +6,9 @@ import android.service.dreams.DreamService;
 public class SakinahDream extends DreamService {
     private SakinahScene scene;
 
+    /** Texts, digits and direction follow the language chosen in the app (see Lang.wrap). */
+    @Override protected void attachBaseContext(android.content.Context base) { super.attachBaseContext(Lang.wrap(base)); }
+
     @Override public void onAttachedToWindow() {
         super.onAttachedToWindow();
         setInteractive(false);

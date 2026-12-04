@@ -11,6 +11,8 @@ import android.view.WindowManager;
 public class PreviewActivity extends Activity {
     private SakinahScene scene;
 
+    @Override protected void attachBaseContext(android.content.Context base) { super.attachBaseContext(Lang.wrap(base)); }
+
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);

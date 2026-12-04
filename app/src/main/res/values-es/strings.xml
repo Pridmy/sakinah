@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle">Ajustes del salvapantallas</string>
+    <string name="sec_location">Ubicación</string>
+    <string name="row_city">Ciudad</string>
+    <string name="row_detected">Ubicación detectada</string>
+    <string name="auto">Auto</string>
+    <string name="not_detected">Aún no detectada · pulsa para detectar ahora</string>
+    <string name="src_device">ubicación del dispositivo</string>
+    <string name="src_ip">según la dirección de internet (IP)</string>
+    <string name="press_refresh">pulsa para actualizar</string>
+    <string name="sec_prayer">Horarios de oración</string>
+    <string name="row_method">Método de cálculo</string>
+    <string name="sec_appearance">Apariencia</string>
+    <string name="row_language">Idioma</string>
+    <string name="row_font">Fuente</string>
+    <string name="sec_show">Qué mostrar</string>
+    <string name="t_clock">Reloj</string>
+    <string name="t_hijri">Fecha hegiriana</string>
+    <string name="t_greg">Fecha gregoriana</string>
+    <string name="t_adhkar">Adhkar</string>
+    <string name="t_prayers">Horarios de oración y cuenta atrás</string>
+    <string name="t_weather">Tiempo</string>
+    <string name="sec_try">Probar</string>
+    <string name="row_preview">Vista previa del salvapantallas</string>
+    <string name="preview_hint">pulsa cualquier botón para salir</string>
+    <string name="row_set">Establecer Sakinah como salvapantallas</string>
+    <string name="set_hint">abre los ajustes del salvapantallas del sistema</string>
+    <string name="footer">Datos: Aladhan (horarios de oración) · Open-Meteo (tiempo, búsqueda de ciudades) · ipwho.is (ubicación por IP)</string>
+    <string name="on">Activado</string>
+    <string name="off">Desactivado</string>
+    <string name="city_auto">Automática (recomendado)</string>
+    <string name="city_search">Buscar una ciudad…</string>
+    <string name="city_coords">Introducir latitud / longitud…</string>
+    <string name="hint_city">Nombre de la ciudad</string>
+    <string name="dlg_search">Buscar una ciudad</string>
+    <string name="btn_search">Buscar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_ok">Aceptar</string>
+    <string name="toast_searching">Buscando…</string>
+    <string name="toast_offline">No se pudo conectar a internet</string>
+    <string name="toast_none">Sin resultados</string>
+    <string name="dlg_pick">Elige la ciudad</string>
+    <string name="dlg_coords">Coordenadas</string>
+    <string name="hint_name">Nombre (opcional)</string>
+    <string name="hint_lat">Latitud, p. ej. 21.4225</string>
+    <string name="hint_lon">Longitud, p. ej. 39.8262</string>
+    <string name="toast_bad_coords">Coordenadas no válidas</string>
+    <string name="toast_detecting">Detectando ubicación…</string>
+    <string name="toast_detect_failed">No se pudo detectar la ubicación; se usa La Meca</string>
+    <string name="toast_font_missing">No se encontró el archivo de fuente. Colócalo aquí: %1$s</string>
+    <string name="dlg_set_title">Establecer el salvapantallas</string>
+    <string name="dlg_set_msg">Este dispositivo oculta el ajuste del salvapantallas. Desde un ordenador, ejecuta:\n\n%1$s</string>
+    <string name="first_auto">Detectar mi ciudad automáticamente (recomendado)</string>
+    <string name="first_makkah">Usar La Meca</string>
+    <string name="first_title">Te damos la bienvenida a Sakinah — elige tu ciudad</string>
+    <string name="makkah">La Meca</string>
+    <string name="lang_system">Idioma del sistema</string>
+    <string name="font_system">Fuente del sistema</string>
+    <string name="font_custom">Mi propia fuente (fonts/custom.ttf o .otf)</string>
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+    <string name="prayer_jumuah">Yumu\'a</string>
+    <string name="countdown_fmt">%1$s en %2$s</string>
+    <string name="highlow_fmt">Máx. %1$s   Mín. %2$s</string>
+    <string name="fmt_greg">%1$s de %2$s de %3$s</string>
+    <string name="fmt_hijri">%1$s de %2$s de %3$s AH</string>
+    <string name="fmt_weekday_date">%1$s, %2$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="wx_sunny">Soleado</string>
+    <string name="wx_clear">Despejado</string>
+    <string name="wx_mostly_sunny">Mayormente soleado</string>
+    <string name="wx_mostly_clear">Mayormente despejado</string>
+    <string name="wx_partly_cloudy">Parcialmente nublado</string>
+    <string name="wx_cloudy">Nublado</string>
+    <string name="wx_fog">Niebla</string>
+    <string name="wx_drizzle">Llovizna</string>
+    <string name="wx_rain">Lluvia</string>
+    <string name="wx_snow">Nieve</string>
+    <string name="wx_showers">Chubascos</string>
+    <string name="wx_snow_showers">Chubascos de nieve</string>
+    <string name="wx_thunderstorm">Tormenta</string>
+    <string-array name="adhkar_meanings">
+        <item>Gloria y alabanza a Alá; gloria a Alá, el Grandioso</item>
+        <item>No hay más dios que Alá, único y sin asociado. Suyo es el dominio y Suya es la alabanza, y Él tiene poder sobre todas las cosas</item>
+        <item>Pido perdón a Alá y me arrepiento ante Él</item>
+        <item>Oh Alá, bendice y concede la paz a nuestro Profeta Mahoma</item>
+        <item>No hay poder ni fuerza sino en Alá</item>
+        <item>Gloria a Alá, alabado sea Alá, no hay más dios que Alá, Alá es el más grande</item>
+        <item>Alá me basta; no hay más dios que Él. En Él confío, y Él es el Señor del Trono Inmenso</item>
+        <item>Señor mío, perdóname y acepta mi arrepentimiento; Tú eres quien acepta el arrepentimiento, el Misericordioso</item>
+        <item>Oh Viviente, oh Sustentador, por Tu misericordia pido auxilio</item>
+        <item>Estoy satisfecho con Alá como mi Señor, con el Islam como mi religión y con Mahoma como mi Profeta</item>
+        <item>Oh Alá, ayúdame a recordarte, a agradecerte y a adorarte bien</item>
+        <item>Gloria y alabanza a Alá, tantas veces como el número de Su creación, cuanto Le complazca, el peso de Su Trono y la tinta de Sus palabras</item>
+    </string-array>
+</resources>

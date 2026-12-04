@@ -29,12 +29,14 @@ final class SakinahScene {
     private static final int GOLD = 0xFFE8C77A;
 
     private final Context ctx;
-    private final boolean ar;
+    /** The language in use, whether it is written right to left, and whether it uses Arabic-Indic digits (Arabic only). */
+    private final String lang;
+    private final boolean rtl, arabicDigits;
     private final Handler h = new Handler(Looper.getMainLooper());
     private final Random rnd = new Random();
     private ExecutorService io;
     private Data data;
-    private Typeface light, regular;
+    private Typeface light, regular, zikrFont;
 
     private boolean showClock, showHijri, showGreg, showAzkar, showPrayers, showWeather;
 
@@ -47,11 +49,14 @@ final class SakinahScene {
     private final TextView[] pName = new TextView[5], pTime = new TextView[5];
     private final LinearLayout[] pCell = new LinearLayout[5];
     private int zikrIndex;
+    private final String[] adhkar, meanings;
     private boolean fetching, running;
 
     SakinahScene(Context context) {
         ctx = context;
-        ar = Config.ar(ctx);
+        lang = Config.lang(ctx);
+        rtl = Lang.rtl(lang);
+        arabicDigits = lang.equals("ar");
         showClock = Config.flag(ctx, "show_clock");
         showHijri = Config.flag(ctx, "show_hijri");
         showGreg = Config.flag(ctx, "show_greg");
@@ -59,11 +64,14 @@ final class SakinahScene {
         showPrayers = Config.flag(ctx, "show_prayers");
         showWeather = Config.flag(ctx, "show_weather");
         data = new Data(ctx);
-        Typeface[] f = Fonts.load(ctx, Config.font(ctx));
+        adhkar = I18n.adhkar(ctx);
+        meanings = I18n.meanings(ctx);
+        Typeface[] f = Fonts.loadFor(ctx, Config.font(ctx), lang);
         light = f[0];
         regular = f[1];
+        zikrFont = f[2];
         root = build();
-        zikrIndex = rnd.nextInt(I18n.AZKAR.length);
+        zikrIndex = rnd.nextInt(adhkar.length);
         showZikr();
         refreshAll();
     }
@@ -99,7 +107,7 @@ final class SakinahScene {
     }
 
     private View build() {
-        int dir = ar ? View.LAYOUT_DIRECTION_RTL : View.LAYOUT_DIRECTION_LTR;
+        int dir = rtl ? View.LAYOUT_DIRECTION_RTL : View.LAYOUT_DIRECTION_LTR;
         FrameLayout root = new FrameLayout(ctx);
         root.setLayoutDirection(dir);
         root.setBackgroundColor(Color.BLACK);
@@ -164,7 +172,7 @@ final class SakinahScene {
         zikrBox = new LinearLayout(ctx);
         zikrBox.setOrientation(LinearLayout.VERTICAL);
         zikrBox.setGravity(Gravity.CENTER_HORIZONTAL);
-        zikr = text(22, light, 0xC8FFFFFF);
+        zikr = text(22, zikrFont, 0xC8FFFFFF);
         zikr.setGravity(Gravity.CENTER);
         zikr.setLineSpacing(0, 1.25f);
         zikr.setMaxWidth(dp(620));
@@ -175,7 +183,7 @@ final class SakinahScene {
         zikrTr.setMaxWidth(dp(560));
         LinearLayout.LayoutParams trp = new LinearLayout.LayoutParams(-2, -2);
         trp.topMargin = dp(10);
-        if (!ar) zikrBox.addView(zikrTr, trp);
+        if (!lang.equals("ar")) zikrBox.addView(zikrTr, trp);
         FrameLayout.LayoutParams zp = new FrameLayout.LayoutParams(-2, -2, Gravity.CENTER);
         zp.topMargin = dp(10);
         if (showAzkar) stage.addView(zikrBox, zp);
@@ -218,14 +226,14 @@ final class SakinahScene {
     // ---------- updates ----------
     /** Digits in the language of the screensaver. */
     private String dg(String s) {
-        if (!ar) return s;
+        if (!arabicDigits) return s;
         StringBuilder b = new StringBuilder(s.length());
         for (char c : s.toCharArray()) b.append(c >= '0' && c <= '9' ? (char) ('\u0660' + (c - '0')) : c);
         return b.toString();
     }
 
     /** A temperature with the degree sign on its right, isolated from the RTL text around it. */
-    private String deg(float v) { return ar ? "\u2066" + dg(String.valueOf(Math.round(v))) + "°\u2069" : Math.round(v) + "°"; }
+    private String deg(float v) { return rtl ? "\u2066" + dg(String.valueOf(Math.round(v))) + "°\u2069" : Math.round(v) + "°"; }
 
     private boolean h24() { return DateFormat.is24HourFormat(ctx); }
 
@@ -236,8 +244,8 @@ final class SakinahScene {
     }
 
     private void showZikr() {
-        zikr.setText(I18n.AZKAR[zikrIndex][0]);
-        zikrTr.setText(I18n.AZKAR[zikrIndex][1]);
+        zikr.setText(adhkar[zikrIndex]);
+        zikrTr.setText(meanings[zikrIndex]);
     }
 
     private void refreshAll() {
@@ -269,15 +277,14 @@ final class SakinahScene {
         int hh = now.get(Calendar.HOUR_OF_DAY), mm = now.get(Calendar.MINUTE);
         clock.setText(hm(hh * 60 + mm));
         ampm.setVisibility(h24() ? View.GONE : View.VISIBLE);
-        ampm.setText(ar ? (hh < 12 ? "ص" : "م") : (hh < 12 ? "AM" : "PM"));
+        ampm.setText(ctx.getString(hh < 12 ? R.string.am : R.string.pm));
     }
 
     private void updateDates(Calendar now) {
         lastDay = now.get(Calendar.DAY_OF_YEAR);
-        String wd = (ar ? I18n.WEEK_AR : I18n.WEEK_EN)[now.get(Calendar.DAY_OF_WEEK) - 1];
-        String gregText = dg(now.get(Calendar.DAY_OF_MONTH) + " " + (ar ? I18n.GREG_AR : I18n.GREG_EN)[now.get(Calendar.MONTH)] + " "
-                + now.get(Calendar.YEAR) + (ar ? " م" : ""));
-        String comma = ar ? "، " : ", ";
+        String wd = I18n.weekdays(lang)[now.get(Calendar.DAY_OF_WEEK) - 1];
+        String gregText = dg(ctx.getString(R.string.fmt_greg, String.valueOf(now.get(Calendar.DAY_OF_MONTH)),
+                I18n.gregMonths(lang)[now.get(Calendar.MONTH)], String.valueOf(now.get(Calendar.YEAR))));
         if (showHijri) {
             int[] hj = data.hijri(now);
             if (hj == null) {
@@ -288,11 +295,12 @@ final class SakinahScene {
                 hj = new int[]{ic.get(android.icu.util.Calendar.DAY_OF_MONTH), ic.get(android.icu.util.Calendar.MONTH) + 1,
                         ic.get(android.icu.util.Calendar.YEAR)};
             }
-            hijri.setText(dg(wd + comma + hj[0] + " " + (ar ? I18n.HIJRI_AR : I18n.HIJRI_EN)[(hj[1] - 1 + 12) % 12] + " " + hj[2]
-                    + (ar ? " هـ" : " AH")));
+            String hijriText = dg(ctx.getString(R.string.fmt_hijri, String.valueOf(hj[0]),
+                    I18n.hijriMonths(ctx, lang)[(hj[1] - 1 + 12) % 12], String.valueOf(hj[2])));
+            hijri.setText(dg(ctx.getString(R.string.fmt_weekday_date, wd, hijriText)));
             greg.setText(gregText);
         } else {
-            hijri.setText(wd + comma + gregText);
+            hijri.setText(ctx.getString(R.string.fmt_weekday_date, wd, gregText));
         }
         updatePrayers(now);
     }
@@ -307,7 +315,7 @@ final class SakinahScene {
             return;
         }
         String[] names = I18n.prayers(ctx);
-        String jumuah = ar ? "الجمعة" : "Jumu'ah";
+        String jumuah = ctx.getString(R.string.prayer_jumuah);
         boolean friday = now.get(Calendar.DAY_OF_WEEK) == Calendar.FRIDAY;
         int sec = now.get(Calendar.HOUR_OF_DAY) * 3600 + now.get(Calendar.MINUTE) * 60 + now.get(Calendar.SECOND);
         int next = -1;
@@ -348,7 +356,7 @@ final class SakinahScene {
         }
         int hh = left / 3600, mm = (left % 3600) / 60, ss = left % 60;
         String clockLeft = String.format(Locale.US, hh > 0 ? "%d:%02d:%02d" : "%2$d:%3$02d", hh, mm, ss);
-        countdown.setText(ar ? dg("باقي على " + nextName + "  " + clockLeft) : nextName + " in " + clockLeft);
+        countdown.setText(dg(ctx.getString(R.string.countdown_fmt, nextName, clockLeft)));
     }
 
     private void updateWeather() {
@@ -361,10 +369,10 @@ final class SakinahScene {
             return;
         }
         temp.setText(deg(data.temp()));
-        String d = I18n.weather(data.code(), data.isDay(), ar);
+        String d = I18n.weather(ctx, data.code(), data.isDay());
         wdesc.setText(d.isEmpty() ? city : city + " · " + d);
         float mx = data.max(), mn = data.min();
-        wminmax.setText(Float.isNaN(mx) ? "" : ar ? "العظمى " + deg(mx) + "   الصغرى " + deg(mn) : "H " + deg(mx) + "   L " + deg(mn));
+        wminmax.setText(Float.isNaN(mx) ? "" : ctx.getString(R.string.highlow_fmt, deg(mx), deg(mn)));
         wicon.set(data.code(), data.isDay());
     }
 
@@ -396,7 +404,7 @@ final class SakinahScene {
     private final Runnable zikrTask = new Runnable() {
         @Override public void run() {
             zikrBox.animate().alpha(0f).setDuration(1500).withEndAction(() -> {
-                zikrIndex = (zikrIndex + 1 + rnd.nextInt(I18n.AZKAR.length - 1)) % I18n.AZKAR.length;
+                zikrIndex = (zikrIndex + 1 + rnd.nextInt(adhkar.length - 1)) % adhkar.length;
                 showZikr();
                 zikrBox.animate().alpha(1f).setDuration(1500).start();
             }).start();

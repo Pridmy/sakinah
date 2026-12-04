@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle">Bildschirmschoner-Einstellungen</string>
+    <string name="sec_location">Standort</string>
+    <string name="row_city">Stadt</string>
+    <string name="row_detected">Erkannter Standort</string>
+    <string name="auto">Auto</string>
+    <string name="not_detected">Noch nicht erkannt · zum Erkennen drücken</string>
+    <string name="src_device">Gerätestandort</string>
+    <string name="src_ip">über die Internetadresse (IP)</string>
+    <string name="press_refresh">zum Aktualisieren drücken</string>
+    <string name="sec_prayer">Gebetszeiten</string>
+    <string name="row_method">Berechnungsmethode</string>
+    <string name="sec_appearance">Darstellung</string>
+    <string name="row_language">Sprache</string>
+    <string name="row_font">Schriftart</string>
+    <string name="sec_show">Anzeige</string>
+    <string name="t_clock">Uhr</string>
+    <string name="t_hijri">Hidschri-Datum</string>
+    <string name="t_greg">Gregorianisches Datum</string>
+    <string name="t_adhkar">Adhkar</string>
+    <string name="t_prayers">Gebetszeiten und Countdown</string>
+    <string name="t_weather">Wetter</string>
+    <string name="sec_try">Ausprobieren</string>
+    <string name="row_preview">Bildschirmschoner ansehen</string>
+    <string name="preview_hint">zum Beenden eine beliebige Taste drücken</string>
+    <string name="row_set">Sakinah als Bildschirmschoner festlegen</string>
+    <string name="set_hint">öffnet die Bildschirmschoner-Einstellungen des Systems</string>
+    <string name="footer">Daten: Aladhan (Gebetszeiten) · Open-Meteo (Wetter, Ortssuche) · ipwho.is (Standort per IP)</string>
+    <string name="on">An</string>
+    <string name="off">Aus</string>
+    <string name="city_auto">Automatisch (empfohlen)</string>
+    <string name="city_search">Stadt suchen…</string>
+    <string name="city_coords">Breiten-/Längengrad eingeben…</string>
+    <string name="hint_city">Stadtname</string>
+    <string name="dlg_search">Stadt suchen</string>
+    <string name="btn_search">Suchen</string>
+    <string name="btn_cancel">Abbrechen</string>
+    <string name="btn_save">Speichern</string>
+    <string name="btn_ok">OK</string>
+    <string name="toast_searching">Suche läuft…</string>
+    <string name="toast_offline">Keine Internetverbindung</string>
+    <string name="toast_none">Keine Ergebnisse</string>
+    <string name="dlg_pick">Stadt auswählen</string>
+    <string name="dlg_coords">Koordinaten</string>
+    <string name="hint_name">Name (optional)</string>
+    <string name="hint_lat">Breitengrad, z. B. 21.4225</string>
+    <string name="hint_lon">Längengrad, z. B. 39.8262</string>
+    <string name="toast_bad_coords">Ungültige Koordinaten</string>
+    <string name="toast_detecting">Standort wird ermittelt…</string>
+    <string name="toast_detect_failed">Standort nicht erkannt; Mekka wird verwendet</string>
+    <string name="toast_font_missing">Schriftdatei nicht gefunden. Lege sie hier ab: %1$s</string>
+    <string name="dlg_set_title">Bildschirmschoner festlegen</string>
+    <string name="dlg_set_msg">Dieses Gerät blendet die Bildschirmschoner-Einstellung aus. Führe an einem Computer aus:\n\n%1$s</string>
+    <string name="first_auto">Meine Stadt automatisch erkennen (empfohlen)</string>
+    <string name="first_makkah">Mekka verwenden</string>
+    <string name="first_title">Willkommen bei Sakinah — wähle deine Stadt</string>
+    <string name="makkah">Mekka</string>
+    <string name="lang_system">Systemsprache</string>
+    <string name="font_system">Systemschrift</string>
+    <string name="font_custom">Eigene Schrift (fonts/custom.ttf oder .otf)</string>
+    <string name="prayer_fajr">Fadschr</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Ischa</string>
+    <string name="prayer_jumuah">Dschumu\'a</string>
+    <string name="countdown_fmt">%1$s in %2$s</string>
+    <string name="highlow_fmt">Max. %1$s   Min. %2$s</string>
+    <string name="fmt_greg">%1$s. %2$s %3$s</string>
+    <string name="fmt_hijri">%1$s. %2$s %3$s n. H.</string>
+    <string name="fmt_weekday_date">%1$s, %2$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="wx_sunny">Sonnig</string>
+    <string name="wx_clear">Klar</string>
+    <string name="wx_mostly_sunny">Überwiegend sonnig</string>
+    <string name="wx_mostly_clear">Überwiegend klar</string>
+    <string name="wx_partly_cloudy">Teils bewölkt</string>
+    <string name="wx_cloudy">Bewölkt</string>
+    <string name="wx_fog">Nebel</string>
+    <string name="wx_drizzle">Nieselregen</string>
+    <string name="wx_rain">Regen</string>
+    <string name="wx_snow">Schnee</string>
+    <string name="wx_showers">Schauer</string>
+    <string name="wx_snow_showers">Schneeschauer</string>
+    <string name="wx_thunderstorm">Gewitter</string>
+    <string-array name="adhkar_meanings">
+        <item>Preis und Lob gebühren Allah; gepriesen sei Allah, der Gewaltige</item>
+        <item>Es gibt keinen Gott außer Allah, dem Einen, der keinen Partner hat. Ihm gehört die Herrschaft und Ihm gebührt das Lob, und Er hat Macht über alle Dinge</item>
+        <item>Ich bitte Allah um Vergebung und wende mich reuig zu Ihm</item>
+        <item>O Allah, segne und grüße unseren Propheten Muhammad</item>
+        <item>Es gibt keine Macht und keine Kraft außer bei Allah</item>
+        <item>Gepriesen sei Allah, Lob gebührt Allah, es gibt keinen Gott außer Allah, Allah ist der Größte</item>
+        <item>Allah genügt mir; es gibt keinen Gott außer Ihm. Auf Ihn vertraue ich, und Er ist der Herr des gewaltigen Thrones</item>
+        <item>Mein Herr, vergib mir und nimm meine Reue an; Du bist der Reue-Annehmende, der Barmherzige</item>
+        <item>O Lebendiger, o Beständiger, durch Deine Barmherzigkeit suche ich Hilfe</item>
+        <item>Ich bin zufrieden mit Allah als Herrn, mit dem Islam als Religion und mit Muhammad als Propheten</item>
+        <item>O Allah, hilf mir, Deiner zu gedenken, Dir zu danken und Dich gut anzubeten</item>
+        <item>Gepriesen sei Allah und Lob gebührt Ihm, so viele wie Seine Schöpfung, wie es Ihm gefällt, so schwer wie Sein Thron und so viel wie die Tinte Seiner Worte</item>
+    </string-array>
+</resources>

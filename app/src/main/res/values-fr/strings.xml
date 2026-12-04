@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle">Paramètres de l\'économiseur d\'écran</string>
+    <string name="sec_location">Localisation</string>
+    <string name="row_city">Ville</string>
+    <string name="row_detected">Position détectée</string>
+    <string name="auto">Auto</string>
+    <string name="not_detected">Pas encore détectée · appuyez pour détecter</string>
+    <string name="src_device">position de l\'appareil</string>
+    <string name="src_ip">d\'après l\'adresse internet (IP)</string>
+    <string name="press_refresh">appuyez pour actualiser</string>
+    <string name="sec_prayer">Horaires de prière</string>
+    <string name="row_method">Méthode de calcul</string>
+    <string name="sec_appearance">Apparence</string>
+    <string name="row_language">Langue</string>
+    <string name="row_font">Police</string>
+    <string name="sec_show">À afficher</string>
+    <string name="t_clock">Horloge</string>
+    <string name="t_hijri">Date hégirienne</string>
+    <string name="t_greg">Date grégorienne</string>
+    <string name="t_adhkar">Adhkar</string>
+    <string name="t_prayers">Horaires de prière et compte à rebours</string>
+    <string name="t_weather">Météo</string>
+    <string name="sec_try">Essayer</string>
+    <string name="row_preview">Aperçu de l\'économiseur d\'écran</string>
+    <string name="preview_hint">appuyez sur n\'importe quelle touche pour quitter</string>
+    <string name="row_set">Définir Sakinah comme économiseur d\'écran</string>
+    <string name="set_hint">ouvre les réglages système de l\'économiseur d\'écran</string>
+    <string name="footer">Données : Aladhan (horaires de prière) · Open-Meteo (météo, recherche de ville) · ipwho.is (position par IP)</string>
+    <string name="on">Activé</string>
+    <string name="off">Désactivé</string>
+    <string name="city_auto">Automatique (recommandé)</string>
+    <string name="city_search">Rechercher une ville…</string>
+    <string name="city_coords">Saisir latitude / longitude…</string>
+    <string name="hint_city">Nom de la ville</string>
+    <string name="dlg_search">Rechercher une ville</string>
+    <string name="btn_search">Rechercher</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_ok">OK</string>
+    <string name="toast_searching">Recherche…</string>
+    <string name="toast_offline">Impossible de se connecter à internet</string>
+    <string name="toast_none">Aucun résultat</string>
+    <string name="dlg_pick">Choisir la ville</string>
+    <string name="dlg_coords">Coordonnées</string>
+    <string name="hint_name">Nom (facultatif)</string>
+    <string name="hint_lat">Latitude, p. ex. 21.4225</string>
+    <string name="hint_lon">Longitude, p. ex. 39.8262</string>
+    <string name="toast_bad_coords">Coordonnées invalides</string>
+    <string name="toast_detecting">Détection de la position…</string>
+    <string name="toast_detect_failed">Position introuvable ; La Mecque est utilisée</string>
+    <string name="toast_font_missing">Fichier de police introuvable. Placez-le ici : %1$s</string>
+    <string name="dlg_set_title">Définir l\'économiseur d\'écran</string>
+    <string name="dlg_set_msg">Cet appareil masque le réglage de l\'économiseur d\'écran. Depuis un ordinateur, exécutez :\n\n%1$s</string>
+    <string name="first_auto">Détecter ma ville automatiquement (recommandé)</string>
+    <string name="first_makkah">Utiliser La Mecque</string>
+    <string name="first_title">Bienvenue dans Sakinah — choisissez votre ville</string>
+    <string name="makkah">La Mecque</string>
+    <string name="lang_system">Langue du système</string>
+    <string name="font_system">Police du système</string>
+    <string name="font_custom">Ma propre police (fonts/custom.ttf ou .otf)</string>
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+    <string name="prayer_jumuah">Joumou\'a</string>
+    <string name="countdown_fmt">%1$s dans %2$s</string>
+    <string name="highlow_fmt">Max %1$s   Min %2$s</string>
+    <string name="fmt_greg">%1$s %2$s %3$s</string>
+    <string name="fmt_hijri">%1$s %2$s %3$s AH</string>
+    <string name="fmt_weekday_date">%1$s, %2$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="wx_sunny">Ensoleillé</string>
+    <string name="wx_clear">Dégagé</string>
+    <string name="wx_mostly_sunny">Plutôt ensoleillé</string>
+    <string name="wx_mostly_clear">Plutôt dégagé</string>
+    <string name="wx_partly_cloudy">Partiellement nuageux</string>
+    <string name="wx_cloudy">Nuageux</string>
+    <string name="wx_fog">Brouillard</string>
+    <string name="wx_drizzle">Bruine</string>
+    <string name="wx_rain">Pluie</string>
+    <string name="wx_snow">Neige</string>
+    <string name="wx_showers">Averses</string>
+    <string name="wx_snow_showers">Averses de neige</string>
+    <string name="wx_thunderstorm">Orage</string>
+    <string-array name="adhkar_meanings">
+        <item>Gloire et louange à Allah ; gloire à Allah, le Très-Grand</item>
+        <item>Il n\'y a de divinité qu\'Allah, Seul, sans associé. À Lui la royauté et à Lui la louange, et Il est capable de toute chose</item>
+        <item>Je demande pardon à Allah et je reviens à Lui en repentir</item>
+        <item>Ô Allah, prie sur notre Prophète Muhammad et accorde-lui la paix</item>
+        <item>Il n\'y a de force ni de puissance qu\'en Allah</item>
+        <item>Gloire à Allah, louange à Allah, il n\'y a de divinité qu\'Allah, Allah est le Plus Grand</item>
+        <item>Allah me suffit ; il n\'y a de divinité que Lui. En Lui je place ma confiance, et Il est le Seigneur du Trône immense</item>
+        <item>Seigneur, pardonne-moi et accepte mon repentir ; Tu es Celui qui accueille le repentir, le Miséricordieux</item>
+        <item>Ô Vivant, ô Subsistant par Toi-même, c\'est par Ta miséricorde que je cherche secours</item>
+        <item>Je suis satisfait d\'Allah comme Seigneur, de l\'islam comme religion et de Muhammad comme Prophète</item>
+        <item>Ô Allah, aide-moi à T\'invoquer, à Te remercier et à bien T\'adorer</item>
+        <item>Gloire et louange à Allah, autant que le nombre de Sa création, selon Son agrément, le poids de Son Trône et l\'encre de Ses paroles</item>
+    </string-array>
+</resources>

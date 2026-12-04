@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="subtitle">اسکرین سیور کی ترتیبات</string>
+    <string name="sec_location">مقام</string>
+    <string name="row_city">شہر</string>
+    <string name="row_detected">معلوم شدہ مقام</string>
+    <string name="auto">خودکار</string>
+    <string name="not_detected">ابھی معلوم نہیں ہوا · ابھی معلوم کرنے کے لیے دبائیں</string>
+    <string name="src_device">ڈیوائس کا مقام</string>
+    <string name="src_ip">انٹرنیٹ ایڈریس (IP) سے</string>
+    <string name="press_refresh">تازہ کرنے کے لیے دبائیں</string>
+    <string name="sec_prayer">اوقاتِ نماز</string>
+    <string name="row_method">حساب کا طریقہ</string>
+    <string name="sec_appearance">ظاہری شکل</string>
+    <string name="row_language">زبان</string>
+    <string name="row_font">فونٹ</string>
+    <string name="sec_show">کیا دکھانا ہے</string>
+    <string name="t_clock">گھڑی</string>
+    <string name="t_hijri">ہجری تاریخ</string>
+    <string name="t_greg">عیسوی تاریخ</string>
+    <string name="t_adhkar">اذکار</string>
+    <string name="t_prayers">اوقاتِ نماز اور الٹی گنتی</string>
+    <string name="t_weather">موسم</string>
+    <string name="sec_try">آزمائیں</string>
+    <string name="row_preview">اسکرین سیور کا پیش منظر</string>
+    <string name="preview_hint">باہر نکلنے کے لیے کوئی بھی بٹن دبائیں</string>
+    <string name="row_set">سکینہ کو اسکرین سیور بنائیں</string>
+    <string name="set_hint">سسٹم کی اسکرین سیور ترتیبات کھولتا ہے</string>
+    <string name="footer">ڈیٹا: Aladhan (اوقاتِ نماز) · Open-Meteo (موسم، شہر کی تلاش) · ipwho.is (IP سے مقام)</string>
+    <string name="on">آن</string>
+    <string name="off">آف</string>
+    <string name="city_auto">خودکار (تجویز کردہ)</string>
+    <string name="city_search">شہر تلاش کریں…</string>
+    <string name="city_coords">عرض بلد / طول بلد درج کریں…</string>
+    <string name="hint_city">شہر کا نام</string>
+    <string name="dlg_search">شہر تلاش کریں</string>
+    <string name="btn_search">تلاش</string>
+    <string name="btn_cancel">منسوخ</string>
+    <string name="btn_save">محفوظ کریں</string>
+    <string name="btn_ok">ٹھیک ہے</string>
+    <string name="toast_searching">تلاش جاری ہے…</string>
+    <string name="toast_offline">انٹرنیٹ سے رابطہ نہیں ہو سکا</string>
+    <string name="toast_none">کوئی نتیجہ نہیں</string>
+    <string name="dlg_pick">شہر منتخب کریں</string>
+    <string name="dlg_coords">نقاط</string>
+    <string name="hint_name">نام (اختیاری)</string>
+    <string name="hint_lat">عرض بلد، مثلاً 21.4225</string>
+    <string name="hint_lon">طول بلد، مثلاً 39.8262</string>
+    <string name="toast_bad_coords">غلط نقاط</string>
+    <string name="toast_detecting">مقام معلوم کیا جا رہا ہے…</string>
+    <string name="toast_detect_failed">مقام معلوم نہیں ہو سکا؛ مکہ مکرمہ استعمال کیا جا رہا ہے</string>
+    <string name="toast_font_missing">فونٹ فائل نہیں ملی۔ اسے یہاں رکھیں: %1$s</string>
+    <string name="dlg_set_title">اسکرین سیور مقرر کریں</string>
+    <string name="dlg_set_msg">یہ ڈیوائس اسکرین سیور کی ترتیب چھپاتی ہے۔ کمپیوٹر سے یہ چلائیں:\n\n%1$s</string>
+    <string name="first_auto">میرا شہر خودکار طور پر معلوم کریں (تجویز کردہ)</string>
+    <string name="first_makkah">مکہ مکرمہ استعمال کریں</string>
+    <string name="first_title">سکینہ میں خوش آمدید — اپنا شہر منتخب کریں</string>
+    <string name="makkah">مکہ مکرمہ</string>
+    <string name="lang_system">سسٹم کی زبان</string>
+    <string name="font_system">سسٹم فونٹ</string>
+    <string name="font_custom">میرا اپنا فونٹ (fonts/custom.ttf یا .otf)</string>
+    <string name="prayer_fajr">فجر</string>
+    <string name="prayer_dhuhr">ظہر</string>
+    <string name="prayer_asr">عصر</string>
+    <string name="prayer_maghrib">مغرب</string>
+    <string name="prayer_isha">عشاء</string>
+    <string name="prayer_jumuah">جمعہ</string>
+    <string name="countdown_fmt">%1$s تک %2$s باقی</string>
+    <string name="highlow_fmt">زیادہ سے زیادہ %1$s   کم سے کم %2$s</string>
+    <string name="fmt_greg">%1$s %2$s %3$s</string>
+    <string name="fmt_hijri">%1$s %2$s %3$s ھ</string>
+    <string name="fmt_weekday_date">%1$s، %2$s</string>
+    <string name="am">AM</string>
+    <string name="pm">PM</string>
+    <string name="wx_sunny">دھوپ</string>
+    <string name="wx_clear">صاف</string>
+    <string name="wx_mostly_sunny">زیادہ تر دھوپ</string>
+    <string name="wx_mostly_clear">زیادہ تر صاف</string>
+    <string name="wx_partly_cloudy">جزوی ابر آلود</string>
+    <string name="wx_cloudy">ابر آلود</string>
+    <string name="wx_fog">دھند</string>
+    <string name="wx_drizzle">ہلکی پھوار</string>
+    <string name="wx_rain">بارش</string>
+    <string name="wx_snow">برف باری</string>
+    <string name="wx_showers">بوچھاڑ</string>
+    <string name="wx_snow_showers">برف کی بوچھاڑ</string>
+    <string name="wx_thunderstorm">گرج چمک کے ساتھ طوفان</string>
+    <string-array name="adhkar_meanings">
+        <item>اللہ پاک ہے اور اپنی حمد کے ساتھ؛ اللہ پاک ہے جو بہت عظمت والا ہے</item>
+        <item>اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں۔ بادشاہی اسی کی ہے اور حمد اسی کے لیے ہے، اور وہ ہر چیز پر قادر ہے</item>
+        <item>میں اللہ سے مغفرت مانگتا ہوں اور اسی کی طرف توبہ کرتا ہوں</item>
+        <item>اے اللہ! ہمارے نبی محمد پر درود و سلام نازل فرما</item>
+        <item>نہ کوئی طاقت ہے اور نہ کوئی قوت، مگر اللہ ہی کی مدد سے</item>
+        <item>اللہ پاک ہے، تمام تعریف اللہ کے لیے ہے، اللہ کے سوا کوئی معبود نہیں، اللہ سب سے بڑا ہے</item>
+        <item>مجھے اللہ ہی کافی ہے، اس کے سوا کوئی معبود نہیں۔ میں نے اسی پر بھروسا کیا اور وہ عرشِ عظیم کا رب ہے</item>
+        <item>اے میرے رب! مجھے بخش دے اور میری توبہ قبول فرما، بے شک تو بہت توبہ قبول کرنے والا، نہایت رحم والا ہے</item>
+        <item>اے زندہ، اے قائم رکھنے والے! تیری رحمت کے وسیلے سے میں مدد چاہتا ہوں</item>
+        <item>میں اللہ کے رب ہونے، اسلام کے دین ہونے اور محمد کے نبی ہونے پر راضی ہوں</item>
+        <item>اے اللہ! اپنے ذکر، اپنے شکر اور اچھے طریقے سے اپنی عبادت کرنے میں میری مدد فرما</item>
+        <item>اللہ پاک ہے اور اس کی حمد کے ساتھ، اس کی مخلوق کی تعداد کے برابر، اس کی رضا کے مطابق، اس کے عرش کے وزن کے برابر اور اس کے کلمات کی سیاہی کے برابر</item>
+    </string-array>
+</resources>
