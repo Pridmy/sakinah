@@ -1,142 +1,141 @@
-# سكينة · Sakinah
+# Sakinah
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/pridmy/sakinah/blob/main/LICENSE)
-[![GitHub](https://img.shields.io/badge/GitHub-pridmy%2Fsakinah-181717?logo=github)](https://github.com/pridmy/sakinah)
-[![Releases](https://img.shields.io/github/v/release/pridmy/sakinah?include_prereleases)](https://github.com/pridmy/sakinah/releases)
+A calm screensaver for Android TV and Google TV: the clock, the Hijri and Gregorian dates, a rotating short
+dhikr, today's five prayer times with a countdown to the next one, and the weather. Dark background, most of
+the screen left empty. In the app the name is written سكينة. Twelve languages, no ads, no account, no API key.
 
-**المصدر:** [github.com/pridmy/sakinah](https://github.com/pridmy/sakinah) · **Source:** [github.com/pridmy/sakinah](https://github.com/pridmy/sakinah)
+![Sakinah on an Android TV](docs/screenshot.jpg)
 
-**شاشة توقف هادئة لتلفزيون أندرويد (Android TV / Google TV)** — ساعة، تاريخ هجري وميلادي، أذكار متجددة، مواقيت الصلاة مع العد التنازلي للصلاة القادمة، والطقس. خلفية داكنة وتوزيع بسيط يترك معظم الشاشة فارغة.
+*Rendered at 1280×720 with the app's own drawing code (English, IBM Plex Sans Arabic).*
 
-**A calm Android TV / Google TV screensaver (DreamService)** — clock, Hijri and Gregorian dates, rotating adhkar, the five prayer times with a countdown to the next one, and the weather. Dark background, minimal layout, most of the screen left empty.
+- **Offline after the first load.** The month's prayer times are cached.
+- **Automatic city.** Android's network location, else approximate IP location; or search a city, or type coordinates.
+- **Everything optional.** Switch off the clock, either date, the adhkar, the prayer row or the weather.
+- **Android 8 or newer**, driven with the remote only.
 
-<!-- TODO: add screenshots: docs/settings.png, docs/screensaver.png -->
-> 📷 Screenshots: *placeholder — add `docs/screensaver.png` and `docs/settings.png`.*
+## Two ways to use it
 
----
+Sakinah is one small APK. It is an ordinary app, so there are two ways to use it.
 
-## العربية
+### With CleanYourTV (recommended)
 
-### المزايا
-- يعمل على أندرويد 8 فما فوق (`minSdk 26`)، واجهة صديقة للريموت (D-pad) ومدعومة في شاشة تطبيقات التلفزيون.
-- **شاشة إعدادات** (تُفتح من شاشة التوقف أو من أيقونة التطبيق):
-  - **المدينة**: تلقائي (الافتراضي)، أو بحث بالاسم، أو إدخال خط العرض والطول.
-  - **طريقة حساب المواقيت** (الافتراضي أم القرى) مع قائمة كاملة بطرق Aladhan.
-  - **المنطقة الزمنية** تؤخذ تلقائيًا من الجهاز.
-  - **اللغة**: عربي أو English.
-  - **الخط**: IBM Plex Sans Arabic، Tajawal، Noto Kufi Arabic (كلها OFL)، خط النظام، أو خطك الخاص.
-  - تشغيل/إيقاف: الأذكار، المواقيت والعد التنازلي، الطقس، التاريخ الهجري، التاريخ الميلادي، الساعة.
-- أول تشغيل يطلب اختيار المدينة؛ إن تخطّيت يُستخدم **مكة المكرمة**.
-- يعمل دون اتصال بعد أول تحميل (تُحفظ مواقيت الشهر).
-- بلا إعلانات ولا تتبّع ولا مفاتيح API.
+[CleanYourTV](https://github.com/Gathin23/cleanyourtv) is a home launcher for Android TV. Sakinah is a **separate
+app that becomes the TV's Android screensaver**. Nothing in the launcher changes: Sakinah never edits it and the
+launcher never needs Sakinah. They meet in two places only:
 
-### التثبيت
-1. فعّل خيارات المطوّر وتصحيح USB / ADB عبر الشبكة على التلفزيون، ثم:
-   ```bash
-   adb connect <TV-IP>:5555
-   adb install -r sakinah-release.apk      # أو app-debug.apk
+| Where | What happens |
+|---|---|
+| **Home** | Sakinah declares a CleanYourTV [module card](https://github.com/Gathin23/cleanyourtv/blob/main/docs/modules.md). The launcher asks once; answer **Show** and a **Sakinah** tile (gold glow) opens Sakinah's settings, with Preview and the language, city and font choices. Hold OK on Settings, then Module cards, to change the answer. |
+| **TV settings > Screen saver** | Choose **Sakinah**. The system, not the launcher, starts it when the TV is idle. |
+
+1. Build and install the APK (see [Build](#build)), for example `adb install -r app-release.apk`.
+2. Press Home and answer the card prompt.
+3. Choose Sakinah as the screensaver, from the tile's **Set Sakinah as the screensaver** row or in the TV's settings.
+   If your TV hides that chooser (many Google TV builds do), run this once:
+   ```sh
+   adb shell 'settings put secure screensaver_components io.github.pridmy.sakinah/.SakinahDream; settings put secure screensaver_enabled 1'
    ```
-2. أو نزّل APK من [صفحة الإصدارات](https://github.com/pridmy/sakinah/releases) وثبّته بأي مدير ملفات.
 
-### تعيين سكينة كشاشة توقف
-- من إعدادات التلفزيون: **الإعدادات ← الجهاز ← شاشة التوقف** (تختلف التسمية حسب الجهاز)، أو من زر «تعيين سكينة كشاشة توقف» داخل التطبيق.
-- إن كان جهازك يخفي هذا الإعداد:
-  ```bash
-  adb shell settings put secure screensaver_components io.github.pridmy.sakinah/.SakinahDream
-  adb shell settings put secure screensaver_enabled 1
-  adb shell settings put secure screensaver_activate_on_sleep 1
-  ```
-- لمدة الانتظار قبل التشغيل (مثلًا 5 دقائق):
-  ```bash
-  adb shell settings put system screen_off_timeout 300000
-  ```
-- لتجربتها فورًا: زر «معاينة» داخل التطبيق، أو `adb shell am start -n com.android.systemui/.Somnambulator`.
+CleanYourTV also has a **Clock** screensaver and a Home-only idle clock (`home_idle_clock_minutes`, off by default).
+Both are separate from Android's selected screensaver: choosing Sakinah replaces the Android screensaver, not that
+Home clock, so leave the Home clock off if Sakinah is the one you want.
 
-### الموقع التلقائي
-وضع «تلقائي» هو الافتراضي: يحاول أولًا موقع أندرويد (مزوّد الشبكة، إذن الموقع التقريبي)، وإن لم يتوفر (أغلب التلفزيونات بلا GPS) يستخدم الموقع التقريبي من عنوان IP عبر خدمة **ipwho.is** (HTTPS، بدون مفتاح). يُحفظ الناتج ويُحدَّث مرة يوميًا على الأكثر، ويظهر اسم المدينة المكتشفة في الإعدادات. يمكنك تجاوزه يدويًا (بحث أو إحداثيات) في أي وقت. موقع الـIP تقريبي (غالبًا على مستوى المدينة) وقد يخطئ مع شبكات VPN أو بعض المزوّدين.
+On a TV without CleanYourTV the card declaration is only a few lines in the manifest and does nothing.
 
-### الخطوط
-الخطوط المرفقة مرخّصة SIL OFL (انظر مجلد `licenses/`). لاستخدام خطك الخاص دون إعادة توزيعه:
-```bash
+### On its own
+
+Install the APK on any Android TV or Google TV (Android 8+), open **Sakinah** from the apps row to pick your city,
+then choose it in **Settings > Device Preferences > Screen saver** (the wording varies) or use the same `adb`
+command as above. No launcher is needed and nothing else is installed.
+
+## Settings
+
+Open the app (or its tile) for: **City** (automatic, search or coordinates), **Calculation method** (Umm al-Qura
+by default, the full Aladhan list), **Language**, **Font**, what to show, **Preview** and **Set Sakinah as the
+screensaver**. The time zone and the 12/24-hour format follow the TV.
+
+## Languages
+
+The app has its own language setting, **System default** or one of these. Arabic and Urdu are right to left.
+
+![Four of the languages: Arabic, Turkish, Russian and Bengali](docs/languages.jpg)
+
+| Code | Language | Code | Language |
+|---|---|---|---|
+| ar | العربية | ur | اردو |
+| en | English | de | Deutsch |
+| fr | Français | ru | Русский |
+| es | Español | hi | हिन्दी |
+| tr | Türkçe | bn | বাংলা |
+| id | Bahasa Indonesia | ms | Bahasa Melayu |
+
+- The **dhikr is always shown in Arabic**. In every other language a line with its meaning sits under it.
+- Weekday and month names come from Android's own locale data. The Hijri months of Arabic and English are
+  written out in the app; the other languages use Android's names for them.
+- Arabic-Indic digits are used for Arabic only. Prayer-method names are shown in English (Arabic for Arabic).
+- Strings are normal Android resources (`res/values-xx`), so a new language is one file: see [CONTRIBUTING](CONTRIBUTING.md).
+
+## Fonts
+
+IBM Plex Sans Arabic (default), Tajawal and Noto Kufi Arabic are bundled under the SIL Open Font License
+([licenses/](licenses/)), or choose the system font, or your own file:
+
+```sh
 adb shell mkdir -p /sdcard/Android/data/io.github.pridmy.sakinah/files/fonts
 adb push MyFont.ttf /sdcard/Android/data/io.github.pridmy.sakinah/files/fonts/custom.ttf
 ```
-ثم اختر «خطي الخاص» من الإعدادات (يدعم `custom.ttf` أو `custom.otf`). إن لم يظهر المجلد شغّل التطبيق مرة واحدة أولًا.
 
-### مصادر البيانات
-- **مواقيت الصلاة والتاريخ الهجري**: [Aladhan API](https://aladhan.com/prayer-times-api) — بدون مفتاح.
-- **الطقس والبحث عن المدن**: [Open-Meteo](https://open-meteo.com/) (بيانات CC BY 4.0؛ للاستخدام غير التجاري المجاني). البحث عن المدن عبر [Open-Meteo Geocoding](https://open-meteo.com/en/docs/geocoding-api).
-- **الموقع من عنوان IP (احتياطي)**: [ipwho.is](https://ipwho.is/) — خدمة مجانية بلا مفتاح بحدود استخدام معقولة (طلب واحد يوميًا فقط من هذا التطبيق).
+A bundled font that lacks a language's letters is swapped automatically so nothing shows as an empty box: Plex and
+Tajawal have no Turkish letters (Noto Kufi is used), Tajawal has no Urdu letters (Plex is used), and Russian, Hindi
+and Bengali use the system font, which must contain those scripts.
 
-### البناء من المصدر
-```bash
-./gradlew assembleDebug      # app/build/outputs/apk/debug/app-debug.apk
-./gradlew assembleRelease    # موقّع بمفتاح debug للتثبيت عبر ADB؛ استخدم مفتاحك للنشر
+## Permissions
+
+| Permission | Why |
+|---|---|
+| `INTERNET` | Prayer times from Aladhan, weather and city search from Open-Meteo, and, only if the TV has no location, an approximate city from ipwho.is. |
+| `ACCESS_COARSE_LOCATION` | Optional. Lets "Automatic" use the TV's network location, asked only when you choose Automatic. If it is refused or the TV has no location provider, the IP address is used. |
+
+That is all. No account, no ads, no analytics, no background service other than the system-bound screensaver,
+no boot receiver, no overlay. Backups are off. What leaves the TV: the latitude and longitude (four decimals) to Aladhan and Open-Meteo, and the TV's public IP address to ipwho.is when the
+location fallback runs, at most once a day. Settings and cached data stay in the app's private storage.
+
+## Data sources
+
+[Aladhan](https://aladhan.com/prayer-times-api) (prayer times, Hijri date, no key),
+[Open-Meteo](https://open-meteo.com/) (weather and [city search](https://open-meteo.com/en/docs/geocoding-api);
+CC BY 4.0, free for non-commercial use) and [ipwho.is](https://ipwho.is/) (location fallback, no key). Please follow
+each service's terms; if you distribute a fork widely, consider your own proxy.
+
+## Build
+
+JDK 17 and Android SDK 34. No third-party libraries.
+
+```sh
+./gradlew assembleDebug assembleRelease
 ```
-المتطلبات: JDK 17 وAndroid SDK 34. معرّف الحزمة: `io.github.pridmy.sakinah`. المستودع: [github.com/pridmy/sakinah](https://github.com/pridmy/sakinah).
 
----
+The APKs are in `app/build/outputs/apk/`. The release build is signed with the local debug key so it installs over
+ADB; use your own key if you hand builds to others (keep the same key for updates). Package: `io.github.pridmy.sakinah`.
+There are no published releases yet, so build from source.
 
-## English
+## For CleanYourTV maintainers
 
-### Features
-- Android 8+ (`minSdk 26`), D-pad friendly, shows up in the Android TV launcher.
-- **Settings screen** (from the screensaver's settings button or the app icon):
-  - **City**: Auto (default), search by name, or manual latitude/longitude.
-  - **Calculation method** (default Umm al-Qura) with the full Aladhan list.
-  - **Time zone** is taken from the device.
-  - **Language**: Arabic or English.
-  - **Font**: IBM Plex Sans Arabic, Tajawal, Noto Kufi Arabic (all OFL), the system font, or your own font file.
-  - Toggles: adhkar, prayer times and countdown, weather, Hijri date, Gregorian date, clock.
-- First run asks you to pick your city; if skipped, **Makkah** is used.
-- Works offline after the first load (the month's prayer times are cached).
-- No ads, no tracking, no API keys.
+Sakinah is an independent MIT project that can be added under `addons/sakinah/` unchanged:
 
-### Install
-```bash
-adb connect <TV-IP>:5555
-adb install -r sakinah-release.apk      # or app-debug.apk
-```
-Or download the APK from [Releases](https://github.com/pridmy/sakinah/releases) and sideload it with any file manager.
+- Its own Gradle project (`settings.gradle`, `app/`), own package, own README; nothing outside the folder is touched.
+- Module card on the exported `LEANBACK_LAUNCHER` activity (`SettingsActivity`): a `DOCK_CARD` filter,
+  `com.gathin.tvhome.card` meta-data and `res/xml/module_card.xml` (`label="Sakinah"`, `caption="Calm TV screensaver"`).
+- Permissions are listed above and match the manifest (`INTERNET`, `ACCESS_COARSE_LOCATION`).
+- A system screensaver (`DreamService`), like the Photo screensaver add-on; it does not use the launcher's idle clock.
+- No prebuilt APK in the repo, and the fonts are OFL (licences in `licenses/`).
+- Suggested table row: *Calm prayer-times, dates, adhkar and weather screensaver in 12 languages, from Aladhan and
+  Open-Meteo (no key)* · permissions `INTERNET`, coarse location (only for Automatic city).
 
-### Set it as the screensaver
-- TV **Settings → Device Preferences → Screen saver** (wording varies), or the "Set Sakinah as the screensaver" button in the app.
-- If your device hides the setting:
-  ```bash
-  adb shell settings put secure screensaver_components io.github.pridmy.sakinah/.SakinahDream
-  adb shell settings put secure screensaver_enabled 1
-  adb shell settings put secure screensaver_activate_on_sleep 1
-  ```
-- Idle time before it starts (e.g. 5 minutes): `adb shell settings put system screen_off_timeout 300000`
-- Try it right now: the "Preview" row in the app, or `adb shell am start -n com.android.systemui/.Somnambulator`.
+**Tested on:** the code comes from a build that runs on a Xiaomi Mi TV Stick (Android TV 9). Version 1.1.0 (languages,
+this card) has been built and rendered but has not been installed on a TV yet; a photo or screenshot from a real
+TV will replace the rendered image above before any pull request.
 
-### Automatic location
-"Auto" is the default. It first tries Android's network location (coarse permission). Most TVs have no GPS or location provider, so it falls back to approximate **IP geolocation** through **ipwho.is** (HTTPS, no key). The result is cached and refreshed at most once a day; the detected city is shown in Settings. Override it any time with a city search or coordinates. IP geolocation is approximate (city level at best) and can be wrong behind a VPN or with some ISPs. If everything fails, Makkah is used.
+## License
 
-### Fonts
-Bundled fonts are under the SIL OFL (see `licenses/`). To use your own font privately, without redistributing it:
-```bash
-adb shell mkdir -p /sdcard/Android/data/io.github.pridmy.sakinah/files/fonts
-adb push MyFont.ttf /sdcard/Android/data/io.github.pridmy.sakinah/files/fonts/custom.ttf
-```
-Then choose "My own font" in Settings (`custom.ttf` or `custom.otf`). Launch the app once first so the folder exists.
-
-### Data sources & attribution
-- **Prayer times and Hijri date**: [Aladhan API](https://aladhan.com/prayer-times-api), no key.
-- **Weather and city search**: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0 data, free for non-commercial use) and its [Geocoding API](https://open-meteo.com/en/docs/geocoding-api).
-- **IP location (fallback)**: [ipwho.is](https://ipwho.is/), free without a key, with fair-use limits (this app makes at most one request a day).
-
-Please respect each service's terms. If you fork and distribute this widely, consider hosting your own proxy.
-
-### Build
-```bash
-./gradlew assembleDebug      # app/build/outputs/apk/debug/app-debug.apk
-./gradlew assembleRelease    # signed with the debug key for ADB sideloading; use your own key to publish
-```
-Requires JDK 17 and Android SDK 34. Package name: `io.github.pridmy.sakinah`. Repository: [github.com/pridmy/sakinah](https://github.com/pridmy/sakinah).
-
-### Project layout
-`SakinahScene` (the drawing, shared by the dream and the preview) · `SakinahDream` (DreamService) · `SettingsActivity` · `Locator` (auto location, city search) · `Data` (Aladhan + Open-Meteo + cache) · `Fonts` · `I18n` · `Config`.
-
-## Credits & license
-Code: [MIT](LICENSE). Fonts: SIL OFL 1.1 — IBM Plex Sans Arabic, Tajawal, Noto Kufi Arabic (see [licenses/](licenses/)).
+Code: [MIT](LICENSE). Fonts: SIL OFL 1.1, see [licenses/](licenses/).

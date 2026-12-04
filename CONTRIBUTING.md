@@ -1,18 +1,25 @@
-# Contributing / المساهمة
+# Contributing
 
-**English** — Thanks for helping! Bug reports, translations, new open-licensed fonts, more adhkar and device-specific fixes are all welcome.
+Bug reports, translations, device fixes and new adhkar are welcome. Open an issue first for a big change.
 
-- Build: `./gradlew assembleDebug` (JDK 17, Android SDK 34). No third-party dependencies.
-- Keep it light: a screensaver runs on very small TV sticks. No heavy libraries, no analytics, no ads, no API keys.
-- Only add fonts under the SIL Open Font License (or similarly permissive) and include the license file in `licenses/`.
-- Test on a real Android TV / Google TV device if you can (`minSdk` is 26). Mention the device in the pull request.
-- Keep texts bilingual: every new string needs an Arabic and an English version.
-- Open an issue before a big change.
+- **Build:** `./gradlew assembleDebug assembleRelease` (JDK 17, Android SDK 34). No third-party libraries.
+- **Keep it light.** It runs on small TV sticks: no heavy libraries, no analytics, no ads, no API keys.
+- **Fonts:** only SIL OFL (or similarly permissive) fonts, with the licence file in `licenses/`.
+- **Test on a real Android TV or Google TV** if you can (`minSdk` 26) and name the device in the pull request.
+- **Repository text is English:** README, this file, code comments and commit messages. The app's own texts are
+  translated through string resources.
 
-**العربية** — شكرًا لمساهمتك! نرحّب بتقارير الأخطاء والترجمات والخطوط المفتوحة وأذكار جديدة وإصلاحات للأجهزة المختلفة.
+## Adding or fixing a language
 
-- البناء: `./gradlew assembleDebug` (JDK 17 وAndroid SDK 34)، بدون مكتبات خارجية.
-- حافظ على الخفة: الشاشة تعمل على أجهزة صغيرة. لا إعلانات ولا تتبّع ولا مفاتيح API.
-- أضف خطوطًا برخصة SIL OFL (أو ما يشبهها) فقط مع ملف الرخصة في `licenses/`.
-- جرّب على جهاز Android TV حقيقي إن أمكن، وأذكر الجهاز في طلب الدمج.
-- كل نص جديد يحتاج نسخة عربية وإنجليزية.
+1. Copy `app/src/main/res/values/strings.xml` to `values-<code>/strings.xml` (Indonesian is `values-in`) and translate
+   every string, including the twelve `adhkar_meanings`. Keep the `%1$s` placeholders and put them where the
+   language needs them.
+2. For the adhkar use the standard, widely accepted translation of each Arabic text; do not paraphrase. Ask a
+   native speaker to check the rest.
+3. Add the code and the language's own name to `Lang.CODES` and `Lang.NAMES`, and the code to the right-to-left
+   check in `Lang.rtl` if it is written right to left.
+4. Check the glyphs: every character must exist in the bundled font or in Android's system font. If a script is
+   missing from the bundled fonts, add the language to `Fonts.loadFor` so it uses the system font.
+5. Preview the screensaver in the new language and attach a screenshot.
+
+Dates use Android's locale data; only the Hijri months of Arabic and English are in `res/values*/arrays.xml`.

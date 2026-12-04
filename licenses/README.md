@@ -1,4 +1,4 @@
-# Font licenses / رخص الخطوط
+# Font licenses
 
 All bundled fonts are licensed under the SIL Open Font License 1.1.
 
