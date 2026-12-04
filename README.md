@@ -58,7 +58,7 @@ screensaver**. The time zone and the 12/24-hour format follow the TV.
 
 The app has its own language setting, **System default** or one of these. Arabic and Urdu are right to left.
 
-![Four of the languages: Arabic, Turkish, Russian and Bengali](docs/languages.jpg)
+![Four of the languages: Arabic, Turkish, Russian and Bengali](docs/languages.png)
 
 | Code | Language | Code | Language |
 |---|---|---|---|
