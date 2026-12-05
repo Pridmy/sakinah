@@ -222,9 +222,9 @@ Version 1.1.0 on a Xiaomi Mi TV Stick (Android TV 9, 1920×1080), installed with
 
 | Status | What |
 |---|---|
-| Tested successfully | Install over ADB. Sakinah listed in **Settings > Device Preferences > Screen saver** and selected there. The screensaver started from **Start now** and after the TV's idle timeout (5 minutes), exited with Back or OK, and started again. Clock, Hijri and Gregorian dates, dhikr, prayer times with the Jumu'ah countdown, and weather loaded live. Arabic (right to left), English, Turkish and Bengali on screen, with the city name in the chosen language. Settings screen and Preview. No crash or ANR in the log during these runs. |
+| Tested successfully | Install over ADB. Sakinah listed in **Settings > Device Preferences > Screen saver** and selected there. The screensaver started from **Start now** and after the TV's idle timeout (5 minutes), exited with Back or OK, and started again. Clock, Hijri and Gregorian dates, dhikr, prayer times with the Jumu'ah countdown, and weather loaded live. Arabic (right to left), English, Turkish and Bengali on screen, with the city name in the chosen language. Settings screen and Preview. The physical remote was tested by the owner and worked. No crash or ANR in the log during these runs. |
 | Tested with a local simulation only | Failed requests: HTTP errors, a timeout, an empty or invalid answer and a short month, simulated in-process with Robolectric in a local harness that is not part of this repository, without cutting the TV's network. Nothing is cached or shown from a failed answer, the cached month and last weather are kept, and a later good answer is used. |
-| Not tested | The physical remote (keys were sent with ADB). The other 8 languages on the TV. Automatic city detection and city search on the TV. A real loss of network on the TV. Long runs (hours). Google TV and other devices. |
+| Not tested | The other 8 languages on the TV. Automatic city detection and city search on the TV. A real loss of network on the TV. Long runs (hours). Google TV and other devices. |
 
 ## Limitations
 
@@ -251,7 +251,7 @@ Sakinah is an independent MIT project that can be added under `addons/sakinah/` 
   Open-Meteo, no key)*; permissions `INTERNET`, coarse location (only for the automatic city).
 
 Before a pull request: the add-on rules ask for a screenshot from a real TV and a "Tested on" line for a real TV. Both
-are above ([Screenshots](#screenshots), [Tested on](#tested-on)); the physical remote has not been tested yet.
+are above ([Screenshots](#screenshots), [Tested on](#tested-on)); the physical remote was tested by the owner and worked.
 
 ## Contributing
 
